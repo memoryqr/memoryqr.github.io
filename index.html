@@ -97,7 +97,19 @@ h2,.intro{text-align:center;margin-inline:auto}
 <section class="w" id="articles"><h2 data-t="hArt"></h2><div class="grid" id="aGrid"></div></section>
 <section class="w" id="guide"><h2 data-t="hGuide"></h2><div class="grid steps" id="gGrid"></div></section>
 <section class="w" id="contacts"><div class="grid box">
-<div><h2 data-t="hCont"></h2><p data-t="cont"></p><a class="mail" href="mailto:me.memoryqr@gmail.com">me.memoryqr@gmail.com</a><button class="btn ghost" id="copy" data-t="copy"></button></div>
+<div>
+  <h2 data-t="hCont"></h2>
+  <p data-t="cont"></p>
+  <a class="mail" href="mailto:me.memoryqr@gmail.com">me.memoryqr@gmail.com</a>
+  <button class="btn ghost" id="copy" data-t="copy"></button>
+  <div style="margin-top: 24px; display: inline-flex; align-items: center; gap: 16px; background: #FFFFFF; padding: 14px 18px; border-radius: 16px; border: 1.5px solid #8C7A5B; box-shadow: 0 8px 24px rgba(140, 122, 91, 0.1); max-width: 340px; text-align: left;">
+    <img src="site-qr.png" alt="MemoryQR QR Code" style="width: 82px; height: 82px; border-radius: 8px; display: block; flex-shrink: 0;">
+    <div>
+      <strong style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #2C2C2C; margin-bottom: 2px;" data-t="qrTitle">Scan Me</strong>
+      <span style="font-size: 13px; color: #5E5B55; line-height: 1.4; display: block;" data-t="qrHint">Point your phone camera to open or save this page</span>
+    </div>
+  </div>
+</div>
 <form class="card" id="form">
 <label><span data-t="fName"></span><input name="name" required></label>
 <label><span data-t="fLang"></span><select name="language"><option>English</option><option>Русский</option><option>Беларуская</option><option>Polski</option><option>Deutsch</option></select></label>
