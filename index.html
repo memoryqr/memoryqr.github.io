@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MemoryQR — Digital Memorial Pages via QR Code</title>
+<meta name="description" content="Personal digital memorial pages with photos, video, AI portrait animation and biography, opened by a QR code on a headstone or columbarium.">
+<meta name="keywords" content="QR memorial, digital memorial page, QR code headstone, columbarium, photo restoration, genealogy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MemoryQR — Digital Memorial Pages">
+<meta property="og:description" content="Keep a loved one's living story forever.">
+<meta property="og:url" content="https://memoryqr.github.io/memoryqr/">
+<link rel="canonical" href="https://memoryqr.github.io/memoryqr/">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF9F6;--card:#F2EFE9;--ink:#2C2C2C;--acc:#8C7A5B}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3,.brand{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.15}
+h1{font-size:clamp(2.3rem,6vw,4rem)}h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:20px}h3{font-size:1.55rem;margin-bottom:8px}
+a{color:inherit}
+.w{max-width:1120px;margin:auto;padding:0 20px}
+section{padding:72px 0}
+header{position:sticky;top:0;background:var(--bg);z-index:5}
+header .w{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-block:12px}
+.brand{display:flex;align-items:center;gap:8px;font-size:1.6rem;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;order:3;width:100%}nav a{text-decoration:none;font-size:.9rem}
+.lang button{border:0;background:none;padding:6px;cursor:pointer;color:var(--ink);font:500 .85rem Inter}
+.lang button[aria-pressed=true]{color:var(--acc);text-decoration:underline}
+@media(min-width:900px){nav{order:0;width:auto}}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.hero{align-items:center}.hero p{margin:22px 0 30px;max-width:54ch}
+.photo{min-height:240px;border-radius:24px;background:var(--card) center/cover;box-shadow:0 20px 50px #8c7a5b2e}
+.hero .photo{aspect-ratio:4/5;border-radius:220px 220px 24px 24px}
+.btn{display:inline-block;border:1px solid var(--acc);border-radius:40px;padding:12px 24px;background:var(--acc);color:#fff;text-decoration:none;cursor:pointer;font:500 .95rem Inter;margin:0 8px 10px 0}
+.ghost{background:none;color:var(--ink)}
+.card{background:var(--card);border-radius:18px;padding:28px}
+.card svg{width:36px;height:36px;fill:none;stroke:var(--acc);stroke-width:1.4;margin-bottom:12px}
+.card .photo{margin-bottom:18px}
+.intro{max-width:65ch;margin-bottom:32px}
+.b2b{margin-top:28px;text-align:center;font:600 1.4rem 'Cormorant Garamond',serif;color:var(--acc)}
+.steps{font-size:1.25rem;text-align:center}.steps svg{width:72px;height:72px}
+dialog{margin:auto;width:min(640px,92vw);max-height:85vh;border:0;border-radius:18px;padding:32px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#2c2c2c66}dialog p{margin:14px 0}
+.mail{display:block;font-size:1.2rem;margin:24px 0 16px;overflow-wrap:anywhere}
+label{display:block;margin-bottom:14px;font-size:.9rem}
+input:not([type=checkbox]),select,textarea{width:100%;margin-top:4px;padding:12px;border:1px solid #d8d1c4;border-radius:10px;background:#fff;font:inherit}
+.check{display:flex;gap:10px;align-items:flex-start}.check input{margin-top:6px}
+#status{color:var(--acc);font-weight:500}
+footer{background:var(--card);padding:28px 0;font-size:.9rem}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="brand" href="#top"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#8C7A5B" stroke-width="1.6" aria-hidden="true"><path d="M3 12V3h9M28 3h9v9M37 28v9h-9M12 37H3v-9"/><path d="M20 31V18M20 23c-7 0-9-5-9-9 6 0 9 3 9 9zM20 19c0-6 3-10 9-10 0 6-3 10-9 10z"/></svg>MemoryQR</a>
+<nav><a href="#services" data-t="nServ"></a><a href="#demos" data-t="nDemo"></a><a href="#articles" data-t="nArt"></a><a href="#guide" data-t="nGuide"></a><a href="#contacts" data-t="nCont"></a></nav>
+<div class="lang"></div>
+</div></header>
+<main id="top">
+<section class="w grid hero">
+<div><h1 data-t="h1"></h1><p data-t="sub"></p><a class="btn" href="#demos" data-t="bDemo"></a><a class="btn ghost" href="#contacts" data-t="bReq"></a></div>
+<div class="photo" role="img" aria-label="Flowers in soft light" style="background-image:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=900&q=75')"></div>
+</section>
+<section class="w" id="services"><h2 data-t="hServ"></h2><p class="intro" data-t="intro"></p><div class="grid" id="sGrid"></div><p class="b2b" data-t="b2b"></p></section>
+<section class="w" id="demos"><h2 data-t="hDemo"></h2><div class="grid">
+<article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=800&q=70')"></div><h3 data-t="d1"></h3><p data-t="d1t"></p><br><a class="btn" href="demo1.html" target="_blank" rel="noopener" data-t="open"></a></article>
+<article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=70')"></div><h3 data-t="d2"></h3><p data-t="d2t"></p><br><a class="btn" href="demo2.html" target="_blank" rel="noopener" data-t="open"></a></article>
+</div></section>
+<section class="w" id="articles"><h2 data-t="hArt"></h2><div class="grid" id="aGrid"></div></section>
+<section class="w" id="guide"><h2 data-t="hGuide"></h2><div class="grid steps" id="gGrid"></div></section>
+<section class="w grid" id="contacts">
+<div><h2 data-t="hCont"></h2><p data-t="cont"></p><a class="mail" href="mailto:me.memoryqr@gmail.com">me.memoryqr@gmail.com</a><button class="btn ghost" id="copy" data-t="copy"></button></div>
+<form class="card" id="form">
+<label><span data-t="fName"></span><input name="name" required></label>
+<label><span data-t="fLang"></span><select name="language"><option>English</option><option>Русский</option><option>Беларуская</option><option>Polski</option><option>Deutsch</option></select></label>
+<label><span data-t="fContact"></span><input name="contact" required></label>
+<label><span data-t="fMsg"></span><textarea name="message" rows="4"></textarea></label>
+<label class="check"><input type="checkbox" required><span data-t="agree"></span></label>
+<button class="btn" data-t="send"></button><p id="status" role="status"></p>
+</form>
+</section>
+</main>
+<footer><div class="w"><span>© 2026 MemoryQR · me.memoryqr@gmail.com</span><span><span data-t="by"></span> <a href="https://lololandingpage.netlify.app/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none;color:inherit;font-weight:500"><img src="https://genealogy-belarus.github.io/lolo-logo.png" alt="LoloLandingPage" style="height:22px;width:auto;margin:0 6px">LoloLandingPage</a></span></div></footer>
+<dialog id="modal"><h3></h3><div></div><button class="btn" data-t="close"></button></dialog>
+<script>
+// Вставьте ключ с web3forms.com, полученный на me.memoryqr@gmail.com
+const WEB3KEY='';
+const L=['en','ru','by','pl','de'];
+// порядок в каждой строке: EN, RU, BY, PL, DE
+const D={
+nServ:['Services','Услуги','Паслугі','Usługi','Leistungen'],
+nDemo:['Demos','Демо-примеры','Дэма-прыклады','Przykłady','Beispiele'],
+nArt:['Articles','Статьи','Артыкулы','Artykuły','Artikel'],
+nGuide:['How to open','Инструкция','Інструкцыя','Instrukcja','Anleitung'],
+nCont:['Contact','Контакты','Кантакты','Kontakt','Kontakt'],
+h1:['Keep the living story of someone dear forever','Сохраните живую историю близкого человека навсегда','Захавайце жывую гісторыю блізкага чалавека назаўсёды','Zachowaj żywą historię bliskiej osoby na zawsze','Bewahren Sie die lebendige Geschichte eines geliebten Menschen für immer'],
+sub:['Personal digital memorial pages with video, photos, AI portrait animation and biography, opened by a QR code on a headstone or in a columbarium. You decide what the page holds.','Индивидуальные цифровые страницы памяти с видео, фото, AI-оживлением портретов и биографией, которые открываются по QR-коду на памятнике или в колумбарии. Вы сами решаете, что будет на странице.','Індывідуальныя лічбавыя старонкі памяці з відэа, фота, AI-ажыўленнем партрэтаў і біяграфіяй, якія адкрываюцца па QR-кодзе на помніку або ў калумбарыі. Вы самі вырашаеце, што будзе на старонцы.','Indywidualne cyfrowe strony pamięci z filmami, zdjęciami, animacją portretów AI i biografią, otwierane kodem QR na nagrobku lub w kolumbarium. To Ty decydujesz, co znajdzie się na stronie.','Persönliche digitale Gedenkseiten mit Videos, Fotos, KI-Porträtanimation und Biografie, die sich per QR-Code am Grabstein oder im Kolumbarium öffnen. Sie entscheiden, was auf der Seite steht.'],
+bDemo:['View demos','Посмотреть демо-примеры','Паглядзець дэма-прыклады','Zobacz przykłady','Beispiele ansehen'],
+bReq:['Send a request','Оставить заявку','Пакінуць заяўку','Wyślij zapytanie','Anfrage senden'],
+hServ:['Services and options','Услуги и возможности','Паслугі і магчымасці','Usługi i możliwości','Leistungen und Möglichkeiten'],
+intro:['Every project is made to your wishes and budget. Order a simple photo page or a full family memorial: we calculate the exact price after receiving your request.','Каждый проект создается индивидуально под ваши пожелания и бюджет. Вы можете заказать как лаконичную мини-страницу только с фото, так и полноценный семейный мемориал — мы рассчитываем точную стоимость после получения вашей заявки.','Кожны праект ствараецца індывідуальна пад вашы пажаданні і бюджэт. Можна замовіць і лаканічную міні-старонку толькі з фота, і паўнавартасны сямейны мемарыял — дакладны кошт мы разлічваем пасля атрымання заяўкі.','Każdy projekt tworzymy według Twoich życzeń i budżetu. Możesz zamówić prostą stronę ze zdjęciami lub pełny rodzinny memoriał — dokładną cenę obliczamy po otrzymaniu zapytania.','Jedes Projekt entsteht nach Ihren Wünschen und Ihrem Budget. Ob schlichte Fotoseite oder vollständiges Familiendenkmal: Den genauen Preis berechnen wir nach Ihrer Anfrage.'],
+s1:['Express page','Экспресс-страница','Экспрэс-старонка','Strona ekspresowa','Express-Seite'],
+s1t:['Photo album or music slideshow only, without texts or biography, plus a crisp vector QR code (SVG/PDF).','Фотоальбом или слайд-шоу: лаконичная страница только с фотографиями или готовым видео-слайдшоу под музыку (без текстов и биографии) + четкий векторный QR-код (SVG/PDF).','Фотаальбом або слайд-шоу: старонка толькі з фота ці відэа-слайдшоу пад музыку (без тэкстаў і біяграфіі) + выразны вектарны QR-код (SVG/PDF).','Album lub pokaz slajdów z muzyką, bez tekstów i biografii, oraz wyraźny wektorowy kod QR (SVG/PDF).','Fotoalbum oder Diashow mit Musik, ohne Texte und Biografie, plus scharfer Vektor-QR-Code (SVG/PDF).'],
+s2:['Classic memorial page','Классическая страница памяти','Класічная старонка памяці','Klasyczna strona pamięci','Klassische Gedenkseite'],
+s2t:['Custom design, biography, gallery, audio (voice, favourite music), family diagram from your data and a map route to the grave.','Индивидуальный дизайн, биография, галерея, аудиозаписи (голос, любимая музыка), визуальная схема семьи по вашим данным и кнопка маршрута на карте к месту захоронения.','Індывідуальны дызайн, біяграфія, галерэя, аўдыязапісы (голас, любімая музыка), схема сям’і па вашых звестках і маршрут на карце да месца пахавання.','Indywidualny projekt, biografia, galeria, nagrania (głos, ulubiona muzyka), schemat rodziny i trasa na mapie do grobu.','Individuelles Design, Biografie, Galerie, Tonaufnahmen (Stimme, Lieblingsmusik), Familienschema und Kartenroute zum Grab.'],
+s3:['AI portrait animation and “Hugs”','AI-оживление портретов и «Объятия»','AI-ажыўленне партрэтаў і «Абдымкі»','Animacja portretów AI i „Uściski”','KI-Porträtanimation und „Umarmungen“'],
+s3t:['Gentle animation of old pictures: a warm smile, a glance, a family embrace. Added to the page or ordered as a separate video.','Бережная анимация старых снимков с помощью нейросетей (теплая улыбка, взгляд, объятия близких) — можно добавить на страницу или заказать отдельным видеофайлом.','Беражлівая анімацыя старых здымкаў нейрасеткамі (усмешка, позірк, абдымкі) — на старонцы або асобным відэафайлам.','Delikatna animacja starych zdjęć: ciepły uśmiech, spojrzenie, uścisk. Na stronie lub jako osobny film.','Behutsame Animation alter Bilder: ein Lächeln, ein Blick, eine Umarmung. Auf der Seite oder als eigenes Video.'],
+s4:['Memory video editing','Видеомонтаж воспоминаний','Відэамантаж успамінаў','Montaż filmu wspomnień','Erinnerungsfilm'],
+s4t:['A touching film from family videos and photos, with heartfelt music and titles.','Создание трогательного фильма из семейных видеозаписей и фотографий с душевной музыкой и титрами.','Кранальны фільм з сямейных відэа і фота з душэўнай музыкай і цітрамі.','Wzruszający film z rodzinnych nagrań i zdjęć, z muzyką i napisami.','Ein berührender Film aus Familienvideos und Fotos mit Musik und Titeln.'],
+s5:['Old photo restoration','Реставрация старых фото','Рэстаўрацыя старых фота','Renowacja starych zdjęć','Fotorestaurierung'],
+s5t:['Sharper images, removal of cracks and scratches, delicate colouring of black-and-white portraits.','Улучшение четкости, удаление трещин и царапин, деликатное раскрашивание черно-белых портретов.','Паляпшэнне выразнасці, выдаленне трэшчын і драпін, далікатная расфарбоўка чорна-белых партрэтаў.','Poprawa ostrości, usuwanie pęknięć i rys, delikatna koloryzacja portretów.','Mehr Schärfe, Entfernen von Rissen und Kratzern, behutsame Kolorierung.'],
+s6:['Ancestor archive research','Архивный поиск предков','Архіўны пошук продкаў','Poszukiwanie przodków w archiwach','Ahnenforschung in Archiven'],
+s6t:['A separate service: professional search for parish records and documents to rebuild a family tree from scratch.','Отдельная услуга: профессиональный поиск метрических записей и документов в архивах для восстановления родословной с нуля.','Асобная паслуга: пошук метрычных запісаў і дакументаў у архівах, каб аднавіць радавод з нуля.','Osobna usługa: wyszukiwanie metryk i dokumentów w archiwach, aby odtworzyć drzewo rodu od zera.','Separate Leistung: Suche nach Kirchenbüchern und Dokumenten, um den Stammbaum neu aufzubauen.'],
+b2b:['We welcome cooperation with funeral agencies, columbaria and engraving workshops worldwide.','Открыты к сотрудничеству с ритуальными агентствами, колумбариями и граверными мастерскими по всему миру.','Адкрытыя да супрацоўніцтва з рытуальнымі агенцтвамі, калумбарыямі і гравёрнымі майстэрнямі па ўсім свеце.','Zapraszamy do współpracy domy pogrzebowe, kolumbaria i pracownie grawerskie z całego świata.','Wir kooperieren gern mit Bestattern, Kolumbarien und Gravurwerkstätten weltweit.'],
+hDemo:['Sample pages','Примеры работ (демо-версии)','Прыклады работ (дэма-версіі)','Przykładowe realizacje','Musterseiten'],
+d1:['Demo 1: A classic family story','Демо №1: Классическая семейная история','Дэма №1: Класічная сямейная гісторыя','Demo 1: Klasyczna historia rodzinna','Demo 1: Eine klassische Familiengeschichte'],
+d1t:['Biography, retro gallery, audio player, virtual candle.','Биография, ретро-галерея, аудиоплеер, виртуальная свеча.','Біяграфія, рэтра-галерэя, аўдыяплэер, віртуальная свечка.','Biografia, galeria retro, odtwarzacz audio, wirtualna świeca.','Biografie, Retro-Galerie, Audioplayer, virtuelle Kerze.'],
+d2:['Demo 2: A modern video memorial','Демо №2: Современный видео-мемориал','Дэма №2: Сучасны відэа-мемарыял','Demo 2: Nowoczesny wideo-memoriał','Demo 2: Ein modernes Video-Denkmal'],
+d2t:['Video, memories of loved ones, map route.','Видеоролик, воспоминания близких, кнопка маршрута на карте.','Відэаролік, успаміны блізкіх, маршрут на карце.','Film, wspomnienia bliskich, trasa na mapie.','Video, Erinnerungen der Angehörigen, Kartenroute.'],
+open:['Open demo','Открыть демо','Адкрыць дэма','Otwórz demo','Demo öffnen'],
+hArt:['Articles and world experience','Статьи и мировой опыт','Артыкулы і сусветны вопыт','Artykuły i doświadczenia ze świata','Artikel und Erfahrungen weltweit'],
+read:['Read','Читать','Чытаць','Czytaj','Lesen'],
+close:['Close','Закрыть','Закрыць','Zamknij','Schließen'],
+a1:['From South Korean columbaria to cemeteries in Europe and the US: how QR memorials change remembrance','От современных колумбариев Южной Кореи до кладбищ Европы и США: как QR-мемориалы меняют культуру памяти','Ад сучасных калумбарыяў Паўднёвай Карэі да могілак Еўропы і ЗША: як QR-мемарыялы мяняюць культуру памяці','Od kolumbariów Korei Południowej po cmentarze Europy i USA: jak memoriały QR zmieniają kulturę pamięci','Von Kolumbarien in Südkorea bis zu Friedhöfen in Europa und den USA: wie QR-Gedenkseiten das Erinnern verändern'],
+a1t:['A stone holds only a name and two dates. A small QR code adds the rest: a voice, photographs, a life story.\nIn places where cremation and columbaria are common, such as South Korea, space for words is especially limited. In Europe and the US, families add codes to new and existing headstones.\nThe visit becomes a conversation: grandchildren learn who the person was, and relatives abroad can open the same page from home. A good memorial stays tactful, shares only what the family chooses and has someone who looks after it.','Камень хранит только имя и две даты. Небольшой QR-код добавляет остальное: голос, фотографии, историю жизни.\nТам, где распространены кремация и колумбарии, например в Южной Корее, места для слов особенно мало. В Европе и США семьи добавляют коды как на новые, так и на уже установленные памятники.\nПосещение становится разговором: внуки узнают, каким был человек, а родные за границей открывают ту же страницу из дома. Хороший мемориал тактичен, показывает лишь то, что выбрала семья, и имеет того, кто о нем заботится.','Камень захоўвае толькі імя і дзве даты. Невялікі QR-код дадае астатняе: голас, фотаздымкі, гісторыю жыцця.\nТам, дзе пашыраны крэмацыя і калумбарыі, напрыклад у Паўднёвай Карэі, месца для слоў асабліва мала. У Еўропе і ЗША сем’і дадаюць коды і на новыя, і на ўжо ўсталяваныя помнікі.\nНаведванне становіцца размовай: унукі даведваюцца, якім быў чалавек, а родныя за мяжой адкрываюць тую ж старонку з дому. Добры мемарыял тактоўны, паказвае толькі тое, што выбрала сям’я, і мае таго, хто пра яго дбае.','Kamień mieści tylko imię i dwie daty. Mały kod QR dodaje resztę: głos, zdjęcia, historię życia.\nTam, gdzie popularne są kremacja i kolumbaria, na przykład w Korei Południowej, miejsca na słowa jest szczególnie mało. W Europie i USA rodziny dodają kody do nowych i istniejących nagrobków.\nOdwiedziny stają się rozmową: wnuki poznają człowieka, a krewni za granicą otwierają tę samą stronę z domu. Dobry memoriał jest taktowny, pokazuje tylko to, co wybrała rodzina, i ma opiekuna.','Ein Stein trägt nur einen Namen und zwei Daten. Ein kleiner QR-Code ergänzt den Rest: Stimme, Fotos, Lebensgeschichte.\nWo Feuerbestattung und Kolumbarien verbreitet sind, etwa in Südkorea, ist der Platz für Worte besonders knapp. In Europa und den USA bringen Familien Codes an neuen und bestehenden Grabsteinen an.\nDer Besuch wird zum Gespräch: Enkel lernen den Menschen kennen, Verwandte im Ausland öffnen dieselbe Seite von zu Hause. Eine gute Gedenkseite ist taktvoll, zeigt nur, was die Familie wählt, und wird gepflegt.'],
+a2:['Genealogy and DNA: restoring a family history and solving puzzles of the past','Генеалогия и ДНК-технологии: как архивный поиск и генетические тесты помогают восстановить историю рода и раскрывать загадки прошлого','Генеалогія і ДНК-тэхналогіі: як архіўны пошук і генетычныя тэсты дапамагаюць аднавіць гісторыю роду','Genealogia i DNA: jak archiwa i testy genetyczne pomagają odtworzyć historię rodu','Genealogie und DNA: wie Archive und Gentests Familiengeschichte und Rätsel der Vergangenheit erschließen'],
+a2t:['Start at home: letters, the backs of photographs, the stories of elders. Archives then add parish registers, census lists and civil records, each confirming one link of the chain.\nA DNA test can suggest living relatives and test a family legend. It does not name ancestors by itself, so results are read together with documents. Remember that genetic data is sensitive and may reveal unexpected facts.','Начните дома: письма, подписи на обороте фотографий, рассказы старших. Затем архивы добавляют метрические книги, ревизские сказки и записи актов, и каждый документ подтверждает одно звено цепи.\nДНК-тест может подсказать ныне живущих родственников и проверить семейную легенду. Сам по себе он не называет предков, поэтому результаты читают вместе с документами. Помните: генетические данные чувствительны и могут открыть неожиданные факты.','Пачніце дома: лісты, подпісы на адвароце фота, расповеды старэйшых. Затым архівы дадаюць метрычныя кнігі, рэвізскія сказкі і запісы актаў, і кожны дакумент пацвярджае адно звяно ланцуга.\nДНК-тэст можа падказаць жывых сваякоў і праверыць сямейную легенду. Сам ён не называе продкаў, таму вынікі чытаюць разам з дакументамі. Памятайце: генетычныя даныя адчувальныя і могуць адкрыць нечаканае.','Zacznij w domu: listy, podpisy na odwrocie zdjęć, opowieści starszych. Archiwa dodają metryki, spisy i akta stanu cywilnego, a każdy dokument potwierdza jedno ogniwo.\nTest DNA może wskazać żyjących krewnych i sprawdzić rodzinną legendę. Sam nie nazywa przodków, więc wyniki czyta się razem z dokumentami. Dane genetyczne są wrażliwe i mogą ujawnić niespodziewane fakty.','Beginnen Sie zu Hause: Briefe, Notizen auf Fotos, Erzählungen der Älteren. Archive ergänzen Kirchenbücher, Listen und Standesregister; jedes Dokument bestätigt ein Glied der Kette.\nEin DNA-Test kann lebende Verwandte zeigen und Familienlegenden prüfen. Ahnen benennt er allein nicht, daher gehören Dokumente dazu. Genetische Daten sind sensibel und können Unerwartetes offenbaren.'],
+link:['Genealogy and archive research','Генеалогия и архивные исследования','Генеалогія і архіўныя даследаванні','Genealogia i badania archiwalne','Genealogie und Archivforschung'],
+a3:['Which carrier for a headstone QR code: granite engraving, ceramic or metal','Какой носитель выбрать для QR-кода на памятник: гравировка на граните, металлокерамика или металл','Які носьбіт выбраць для QR-кода на помнік: гравіроўка на граніце, металакераміка ці метал','Jaki nośnik kodu QR na nagrobek: grawer w granicie, ceramika czy metal','Welcher Träger für den QR-Code: Granitgravur, Keramik oder Metall'],
+a3t:['Granite engraving is part of the stone and very durable, but contrast on speckled or light granite can be weak.\nFired ceramic on metal gives sharp contrast and resists fading, yet can chip on impact.\nStainless steel or anodised aluminium plates are light and easy to mount; quality depends on the alloy and marking method.\nWhichever you choose, test the code with several phones before and after installation.','Гравировка на граните становится частью камня и очень долговечна, но на пестром или светлом граните контраст бывает слабым.\nМеталлокерамика дает четкий контраст и не выцветает, но может сколоться от удара.\nПластины из нержавеющей стали или анодированного алюминия легкие и удобны в монтаже; качество зависит от сплава и способа нанесения.\nПри любом выборе проверьте код несколькими телефонами до и после установки.','Гравіроўка на граніце становіцца часткай каменя і вельмі даўгавечная, але на пярэстым ці светлым граніце кантраст бывае слабым.\nМеталакераміка дае выразны кантраст і не выцвітае, але можа адкалоцца ад удару.\nПласціны з нержавеючай сталі ці анадаванага алюмінію лёгкія і зручныя; якасць залежыць ад сплаву і спосабу нанясення.\nПраверце код некалькімі тэлефонамі да і пасля ўстаноўкі.','Grawer w granicie jest częścią kamienia i bardzo trwały, ale na jasnym lub nakrapianym granicie kontrast bywa słaby.\nCeramika na metalu daje ostry kontrast i nie blaknie, lecz może się wyszczerbić.\nPłytki ze stali nierdzewnej lub aluminium są lekkie i łatwe w montażu; jakość zależy od stopu i metody znakowania.\nSprawdź kod kilkoma telefonami przed i po montażu.','Die Granitgravur ist Teil des Steins und sehr haltbar, doch auf gesprenkeltem oder hellem Granit ist der Kontrast oft schwach.\nKeramik auf Metall ist kontrastreich und lichtecht, kann aber bei Stößen abplatzen.\nPlatten aus Edelstahl oder Aluminium sind leicht zu montieren; die Qualität hängt von Legierung und Verfahren ab.\nTesten Sie den Code vor und nach der Montage mit mehreren Handys.'],
+hGuide:['How to open a memory page','Как открыть страницу памяти','Як адкрыць старонку памяці','Jak otworzyć stronę pamięci','So öffnen Sie die Gedenkseite'],
+g1:['1. Open the camera on your phone','1. Откройте камеру телефона','1. Адкрыйце камеру тэлефона','1. Otwórz aparat w telefonie','1. Öffnen Sie die Handykamera'],
+g2:['2. Point it at the QR code','2. Наведите на QR-код','2. Навядзіце на QR-код','2. Skieruj na kod QR','2. Auf den QR-Code richten'],
+g3:['3. Tap the link that appears','3. Нажмите на всплывающую ссылку','3. Націсніце на спасылку, што з’явілася','3. Dotknij wyświetlonego linku','3. Auf den angezeigten Link tippen'],
+hCont:['Write to us','Напишите нам','Напішыце нам','Napisz do nas','Schreiben Sie uns'],
+cont:['We work online worldwide, in writing. Email us or fill in the form: we reply within a day.','Работаем онлайн по всему миру в удобном текстовом формате. Вы можете написать нам напрямую на почту или заполнить форму заявки — мы ответим в течение дня.','Працуем анлайн па ўсім свеце ў тэкставым фармаце. Напішыце нам на пошту або запоўніце форму — адкажам на працягу дня.','Działamy online na całym świecie, pisemnie. Napisz e-mail lub wypełnij formularz — odpowiemy w ciągu dnia.','Wir arbeiten weltweit online und schriftlich. Schreiben Sie uns oder nutzen Sie das Formular: Antwort innerhalb eines Tages.'],
+copy:['Copy email','Скопировать Email','Скапіяваць Email','Kopiuj e-mail','E-Mail kopieren'],
+copied:['Copied!','Скопировано!','Скапіявана!','Skopiowano!','Kopiert!'],
+fName:['Your name','Ваше имя','Ваша імя','Imię','Ihr Name'],
+fLang:['Preferred language','Предпочитаемый язык общения','Пажаданая мова зносін','Preferowany język','Bevorzugte Sprache'],
+fContact:['Contact for reply (Email, Telegram or WhatsApp)','Ваш контакт для ответа (Email, Telegram или WhatsApp)','Ваш кантакт для адказу (Email, Telegram або WhatsApp)','Kontakt do odpowiedzi (e-mail, Telegram lub WhatsApp)','Kontakt für die Antwort (E-Mail, Telegram oder WhatsApp)'],
+fMsg:['Describe your wishes (photos, video, AI animation, story, etc.)','Опишите ваши пожелания (фото, видео, AI-оживление, история и т.д.)','Апішыце пажаданні (фота, відэа, AI-ажыўленне, гісторыя і г.д.)','Opisz życzenia (zdjęcia, film, animacja AI, historia itp.)','Ihre Wünsche (Fotos, Video, KI-Animation, Geschichte usw.)'],
+agree:['I agree to the processing of my personal data and to contact in writing','Я согласен(на) на обработку персональных данных и связь в текстовом формате','Я згодны(на) на апрацоўку персанальных даных і сувязь у тэкставым фармаце','Zgadzam się na przetwarzanie danych osobowych i kontakt pisemny','Ich stimme der Datenverarbeitung und dem schriftlichen Kontakt zu'],
+send:['Send request','Отправить заявку','Адправіць заяўку','Wyślij','Anfrage senden'],
+ok:['Thank you! Your request has been sent.','Спасибо! Ваша заявка отправлена.','Дзякуй! Ваша заяўка адпраўлена.','Dziękujemy! Zapytanie wysłane.','Danke! Ihre Anfrage wurde gesendet.'],
+mailto:['Your email app will open. Press “Send” there to finish.','Откроется почтовая программа. Нажмите в ней «Отправить».','Адкрыецца паштовая праграма. Націсніце ў ёй «Адправіць».','Otworzy się program pocztowy. Naciśnij w nim „Wyślij”.','Ihr E-Mail-Programm öffnet sich. Tippen Sie dort auf „Senden“.'],
+err:['Not sent. Please email us directly.','Не отправлено. Напишите нам на почту.','Не адпраўлена. Напішыце нам на пошту.','Nie wysłano. Napisz do nas e-mail.','Nicht gesendet. Bitte schreiben Sie uns eine E-Mail.'],
+by:['Website by:','Сайт сделан:','Сайт зроблены:','Strona wykonana przez:','Website erstellt von:']
+};
+const $=s=>document.querySelector(s);
+let i=0,art=0,state='';
+const t=k=>D[k][i];
+const icon=p=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>`;
+const S=['M3 5h18v14H3zM3 16l5-5 5 5 3-3 5 5','M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zv14','M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z','M3 6h12v12H3zM15 10l6-4v12l-6-4','M4 20l11-11M14 4l1 3 3 1-3 1-1 3-1-3-3-1 3-1z','M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6'];
+const G=['M3 8h4l2-3h6l2 3h4v11H3zM12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z','M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5M7 7h4v4H7zM13 13h4v4h-4z','M9 12V5a2 2 0 0 1 4 0v6l5 1v5l-2 5h-7l-5-7 2-2z'];
+function fill(){
+const a=$('#modal');
+a.querySelector('h3').textContent=t('a'+art);
+const box=a.querySelector('div');
+box.innerHTML=t('a'+art+'t').split('\n').map(p=>`<p>${p}</p>`).join('');
+if(art==2)box.innerHTML+=`<p><a href="https://genealogy-belarus.github.io/index.html" target="_blank" rel="noopener" style="color:#8C7A5B;text-decoration:underline">${t('link')}</a></p>`;
+}
+function render(){
+document.documentElement.lang=i==2?'be':L[i];
+$('#sGrid').innerHTML=S.map((p,n)=>`<article class="card">${icon(p)}<h3>${t('s'+(n+1))}</h3><p>${t('s'+(n+1)+'t')}</p></article>`).join('');
+$('#aGrid').innerHTML=[1,2,3].map(n=>`<article class="card"><h3>${t('a'+n)}</h3><button class="btn ghost" data-a="${n}">${t('read')}</button></article>`).join('');
+$('#gGrid').innerHTML=G.map((p,n)=>`<div class="card">${icon(p)}<p>${t('g'+(n+1))}</p></div>`).join('');
+document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+$('#status').textContent=state?t(state):'';
+document.querySelectorAll('.lang button').forEach((b,n)=>b.setAttribute('aria-pressed',n==i));
+if(art)fill();
+}
+L.forEach((l,n)=>{const b=document.createElement('button');b.textContent=l.toUpperCase();b.onclick=()=>{i=n;render()};$('.lang').append(b)});
+$('#aGrid').onclick=e=>{const n=e.target.dataset.a;if(n){art=+n;fill();$('#modal').showModal()}};
+$('#modal button').onclick=()=>$('#modal').close();
+$('#modal').onclick=e=>{if(e.target===e.currentTarget)e.target.close()};
+$('#copy').onclick=async e=>{const b=e.target,m='me.memoryqr@gmail.com';
+try{await navigator.clipboard.writeText(m);b.textContent=t('copied');setTimeout(()=>b.textContent=t('copy'),2000)}catch{prompt('Email',m)}};
+$('#form').onsubmit=async e=>{e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f));
+const say=k=>{state=k;$('#status').textContent=t(k)};
+if(!WEB3KEY){say('mailto');location.href='mailto:me.memoryqr@gmail.com?subject=MemoryQR&body='+encodeURIComponent(`${d.name}\n${d.language}\n${d.contact}\n\n${d.message}`);return}
+const btn=f.querySelector('button');btn.disabled=true;
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:WEB3KEY,subject:'MemoryQR request',...d})});
+if(!(await r.json()).success)throw 0;f.reset();say('ok')}catch{say('err')}
+btn.disabled=false};
+render();
+</script>
+</body>
+</html>
