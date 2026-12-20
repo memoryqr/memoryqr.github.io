@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biscuit — MemoryQR</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF5EA;--sand:#EFE4D0;--ink:#2C2C2C;--terra:#B8643F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.75 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.2}
+h1{font-size:clamp(2.4rem,8vw,3.6rem);margin:22px 0 6px}
+h2{font-size:clamp(1.8rem,5vw,2.4rem);margin-bottom:20px;text-align:center;color:var(--terra)}
+.w{max-width:780px;margin:auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 0;flex-wrap:wrap}
+.top a{color:var(--terra);text-decoration:none;font-weight:500}
+.lang button{background:none;border:0;padding:8px 6px;font:500 .85rem Inter;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--terra);text-decoration:underline}
+section{padding:40px 0}
+.sos{margin-top:8px;padding:24px 20px;border:2px solid var(--terra);border-radius:20px;background:#FFF1E8;text-align:center}
+.sos h2{margin-bottom:6px}
+.sos .info{display:grid;gap:12px;margin:18px 0;text-align:left}
+@media(min-width:640px){.sos .info{grid-template-columns:1fr 1fr}}
+.sos .info div{background:#fff;border-radius:12px;padding:14px}
+.sos b{display:block;color:var(--terra)}
+.big{display:block;margin:10px auto 0;max-width:420px;padding:16px;border-radius:14px;font:500 1.1rem Inter;text-align:center;text-decoration:none;background:var(--terra);color:#fff}
+.big.alt{background:#fff;color:var(--terra);border:2px solid var(--terra)}
+.hero{text-align:center}
+.hero img{display:block;width:min(100%,360px);aspect-ratio:1/1;object-fit:cover;object-position:center;margin:auto;border-radius:50%;border:6px solid #fff;box-shadow:0 14px 40px #b8643f33;background:var(--sand)}
+.sub{color:var(--terra)}
+.story p{margin-bottom:18px}
+.card{background:var(--sand);border-radius:18px;padding:24px;text-align:center}
+.btn{display:inline-block;margin:6px 4px 0;padding:12px 24px;border:1px solid var(--terra);border-radius:40px;background:var(--terra);color:#fff;font:500 .95rem Inter;cursor:pointer;text-decoration:none}
+.btn:active{transform:scale(.97)}
+.player{display:flex;align-items:center;gap:12px;margin-top:14px}
+.player input{flex:1;min-width:0;accent-color:var(--terra)}
+.player .btn{margin:0;min-width:104px}
+.time{font-size:.85rem;min-width:84px;text-align:right}
+.gallery{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;background:var(--sand)}
+.gallery p{font-size:.9rem;margin-top:6px}
+.react{text-align:center}.react strong{font-size:1.4rem;color:var(--terra)}
+.cta{text-align:center;background:var(--terra);color:#fff;border-radius:20px;padding:34px 20px}
+.cta h2{color:#fff;margin-bottom:14px}.cta .btn{background:#fff;color:var(--terra);border-color:#fff}
+footer{text-align:center;padding:28px 0;font-size:.85rem}
+@media(prefers-reduced-motion:reduce){.btn:active{transform:none}}
+</style>
+</head>
+<body>
+<div class="w top"><a href="index.html" data-t="back"></a><div class="lang"><button type="button" data-l="0">EN</button><button type="button" data-l="1">RU</button><button type="button" data-l="2">BY</button><button type="button" data-l="3">PL</button><button type="button" data-l="4">DE</button></div></div>
+<main class="w">
+<section class="sos" style="padding-bottom:24px">
+<h2 data-t="sosH"></h2>
+<p><strong data-t="sosName"></strong></p>
+<div class="info"><div><b data-t="charH"></b><span data-t="charT"></span></div><div><b data-t="healthH"></b><span data-t="healthT"></span></div></div>
+<a class="big" href="tel:+10000000000" data-t="call"></a>
+<a class="big alt" href="https://t.me/example" target="_blank" rel="noopener" data-t="tg"></a>
+</section>
+<section class="hero"><img src="demo4-main.jpg" alt="Biscuit"><h1>Biscuit</h1><p class="sub" data-t="sub"></p></section>
+<section class="story"><h2 data-t="hStory"></h2><p data-t="p1"></p><p data-t="p2"></p><p data-t="p3"></p></section>
+<section class="card"><h2 data-t="hMusic"></h2>
+<audio id="au" src="pet.mp3" preload="metadata"></audio>
+<div class="player"><button type="button" class="btn" id="play"></button><input type="range" id="bar" min="0" max="100" value="0" step=".1" aria-label="Progress"><span class="time" id="time">0:00</span></div>
+<p id="aerr" role="status" hidden></p>
+</section>
+<section><h2 data-t="hGal"></h2><div class="gallery">
+<figure><img src="demo4-1.jpg" data-alt="g1" alt="" loading="lazy"><p data-t="g1"></p></figure>
+<figure><img src="demo4-2.jpg" data-alt="g2" alt="" loading="lazy"><p data-t="g2"></p></figure>
+</div></section>
+<section class="react"><p><span data-t="treats"></span> <strong id="n">0</strong></p><button type="button" class="btn" id="treat" data-t="send"></button></section>
+<section class="cta"><h2 data-t="ctaH"></h2><a class="btn" href="index.html#contacts" data-t="ctaB"></a></section>
+</main>
+<footer class="w" data-t="note"></footer>
+<script>
+// порядок: [EN, RU, BY, PL, DE]
+const D={
+back:['← Home','← На главную','← На галоўную','← Strona główna','← Startseite'],
+sosH:['I’m lost! Help me get home','Я потерялся! Помогите вернуться домой','Я згубіўся! Дапамажыце вярнуцца дадому','Zgubiłem się! Pomóż mi wrócić do domu','Ich habe mich verlaufen! Hilf mir nach Hause'],
+sosName:['My name is Biscuit','Меня зовут Бисквит','Мяне завуць Бісквіт','Mam na imię Biszkopt','Ich heiße Keks'],
+charH:['Character','Характер','Характар','Charakter','Charakter'],
+charT:['Friendly with people and dogs. Afraid of thunder and loud noises, so he may hide.','Дружелюбен к людям и собакам. Боится грома и громких звуков, поэтому может прятаться.','Прыязны да людзей і сабак. Баіцца грому і гучных гукаў, таму можа хавацца.','Przyjazny dla ludzi i psów. Boi się burzy i hałasu, dlatego może się chować.','Freundlich zu Menschen und Hunden. Hat Angst vor Donner und Lärm und versteckt sich deshalb.'],
+healthH:['Health','Здоровье','Здароўе','Zdrowie','Gesundheit'],
+healthT:['Microchipped. Takes a joint tablet daily with food, no other problems. Please do not chase him: offer water and call.','Есть чип. Раз в день получает таблетку для суставов с едой, других проблем нет. Не гонитесь за ним: предложите воды и позвоните.','Ёсць чып. Раз на дзень атрымлівае таблетку для суставаў з ежай, іншых праблем няма. Не гоніцеся за ім: прапануйце вады і патэлефануйце.','Ma chip. Raz dziennie dostaje tabletkę na stawy z jedzeniem, poza tym zdrowy. Nie goń go: daj wody i zadzwoń.','Gechippt. Bekommt täglich eine Gelenktablette zum Futter, sonst gesund. Bitte nicht jagen: Wasser anbieten und anrufen.'],
+call:['📞 Call the owner','📞 Позвонить хозяину','📞 Патэлефанаваць гаспадару','📞 Zadzwoń do właściciela','📞 Besitzer anrufen'],
+tg:['✈️ Write on Telegram','✈️ Написать в Telegram','✈️ Напісаць у Telegram','✈️ Napisz na Telegramie','✈️ Auf Telegram schreiben'],
+sub:['Beloved family dog · with us since 2019','Любимый член семьи · с нами с 2019 года','Любімы член сям’і · з намі з 2019 года','Ukochany członek rodziny · z nami od 2019','Geliebtes Familienmitglied · seit 2019 bei uns'],
+hStory:['How he came to our family','Как он появился в нашей семье','Як ён з’явіўся ў нашай сям’і','Jak trafił do naszej rodziny','Wie er zu uns kam'],
+p1:['Biscuit came to us in the spring of 2019: a thin, shy puppy from a shelter who hid under the table for the whole first week.','Бисквит пришел к нам весной 2019 года: худой, робкий щенок из приюта, который всю первую неделю прятался под столом.','Бісквіт прыйшоў да нас вясной 2019 года: худы, нясмелы шчанюк з прытулку, які ўвесь першы тыдзень хаваўся пад сталом.','Biszkopt trafił do nas wiosną 2019 roku: chudy, nieśmiały szczeniak ze schroniska, który przez cały pierwszy tydzień chował się pod stołem.','Keks kam im Frühling 2019 zu uns: ein dünner, scheuer Welpe aus dem Tierheim, der sich die ganze erste Woche unter dem Tisch versteckte.'],
+p2:['Within a month he knew the way to the park, the sound of our car and that the kitchen is the best room in the house.','Через месяц он знал дорогу в парк, звук нашей машины и то, что кухня — лучшая комната в доме.','Праз месяц ён ведаў дарогу ў парк, гук нашай машыны і тое, што кухня — лепшы пакой у доме.','Po miesiącu znał drogę do parku, dźwięk naszego auta i wiedział, że kuchnia to najlepszy pokój w domu.','Nach einem Monat kannte er den Weg zum Park, das Geräusch unseres Autos und wusste: Die Küche ist der beste Raum im Haus.'],
+p3:['Now he waits at the door every evening and greets every neighbour. The QR tag on his collar means that if he ever wanders off, anyone can help him get home.','Теперь он каждый вечер ждет у двери и здоровается со всеми соседями. QR-жетон на ошейнике значит: если он когда-нибудь убежит, любой сможет помочь ему вернуться домой.','Цяпер ён кожны вечар чакае ля дзвярэй і вітаецца з усімі суседзямі. QR-жэтон на ашыйніку значыць: калі ён калі-небудзь збяжыць, любы зможа дапамагчы яму вярнуцца дадому.','Teraz co wieczór czeka przy drzwiach i wita każdego sąsiada. Zawieszka z kodem QR na obroży oznacza, że gdyby kiedyś uciekł, każdy może pomóc mu wrócić do domu.','Jetzt wartet er jeden Abend an der Tür und begrüßt jeden Nachbarn. Der QR-Anhänger am Halsband bedeutet: Läuft er einmal weg, kann ihm jeder nach Hause helfen.'],
+hMusic:['His evening tune','Его вечерняя мелодия','Яго вечаровая мелодыя','Jego wieczorna melodia','Seine Abendmelodie'],
+play:['Play','Слушать','Слухаць','Odtwórz','Abspielen'],
+pause:['Pause','Пауза','Паўза','Pauza','Pause'],
+aerr:['The audio file is not available yet.','Аудиофайл пока недоступен.','Аўдыяфайл пакуль недаступны.','Plik audio jest chwilowo niedostępny.','Die Audiodatei ist noch nicht verfügbar.'],
+hGal:['Favourite moments','Любимые моменты','Любімыя моманты','Ulubione chwile','Lieblingsmomente'],
+g1:['His first day at home, spring 2019','Первый день дома, весна 2019','Першы дзень дома, вясна 2019','Pierwszy dzień w domu, wiosna 2019','Sein erster Tag zu Hause, Frühling 2019'],
+g2:['His favourite spot in the park','Его любимое место в парке','Яго любімае месца ў парку','Jego ulubione miejsce w parku','Sein Lieblingsplatz im Park'],
+treats:['Treats given:','Косточек подарено:','Костачак падорана:','Przysmaków podarowano:','Leckerlis geschenkt:'],
+send:['Pet him and give a treat 🐾','Погладить и угостить косточкой 🐾','Пагладзіць і пачаставаць костачкай 🐾','Pogłaskać i dać przysmak 🐾','Streicheln und ein Leckerli geben 🐾'],
+ctaH:['Want to create a page like this with a QR code?','Хотите создать такую же страницу по QR-коду?','Хочаце стварыць такую ж старонку па QR-кодзе?','Chcesz stworzyć taką stronę z kodem QR?','Möchten Sie eine solche Seite mit QR-Code erstellen?'],
+ctaB:['Learn more','Узнать больше','Даведацца больш','Dowiedz się więcej','Mehr erfahren'],
+note:['A sample MemoryQR page. All names, contacts and materials are fictional and made for demonstration only.','Пример страницы MemoryQR. Все имена, контакты и материалы вымышлены и созданы для демонстрации.','Прыклад старонкі MemoryQR. Усе імёны, кантакты і матэрыялы выдуманыя і створаны для дэманстрацыі.','Przykładowa strona MemoryQR. Wszystkie imiona, kontakty i materiały są fikcyjne i służą wyłącznie prezentacji.','Beispielseite von MemoryQR. Alle Namen, Kontakte und Materialien sind frei erfunden und dienen nur der Demonstration.']
+};
+const $=s=>document.querySelector(s);
+const _L=['en','ru','be','pl','de'];
+let lang=1;
+try{
+  const u=new URLSearchParams(location.search).get('lang');
+  const s=localStorage.getItem('memoryqr_lang');
+  if(u && _L.indexOf(u)>=0) lang=_L.indexOf(u);
+  else if(s && _L.indexOf(s)>=0) lang=_L.indexOf(s);
+}catch(e){}
+const t=k=>D[k][lang];
+const au=$('#au');
+function fmt(x){x=Math.floor(x||0);return Math.floor(x/60)+':'+String(x%60).padStart(2,'0')}
+function store(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
+function save(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+let treats=+store('demo4-treats',87);
+function render(){
+document.documentElement.lang=_L[lang];
+document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+document.querySelectorAll('[data-alt]').forEach(e=>e.alt=t(e.dataset.alt));
+document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===lang));
+$('#play').textContent=t(au.paused?'play':'pause');
+$('#aerr').textContent=t('aerr');
+$('#n').textContent=treats;
+}
+$('#play').onclick=()=>{au.paused?au.play().catch(()=>{$('#aerr').hidden=false}):au.pause()};
+au.onplay=au.onpause=render;
+au.onerror=()=>{$('#aerr').hidden=false};
+au.ontimeupdate=()=>{if(au.duration)$('#bar').value=au.currentTime/au.duration*100;$('#time').textContent=fmt(au.currentTime)+' / '+fmt(au.duration)};
+au.onended=()=>{$('#bar').value=0;render()};
+$('#bar').oninput=e=>{if(au.duration)au.currentTime=au.duration*e.target.value/100};
+$('#treat').onclick=()=>{treats++;save('demo4-treats',treats);$('#n').textContent=treats};
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{
+  lang=+b.dataset.l;
+  try{localStorage.setItem('memoryqr_lang',_L[lang])}catch(e){}
+  render();
+});
+render();
+</script>
+</body>
+</html>
