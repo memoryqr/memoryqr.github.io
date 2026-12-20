@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elena Kowalska — MemoryQR</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF9F6;--card:#F2EFE9;--ink:#2C2C2C;--acc:#8C7A5B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.75 Inter,system-ui,sans-serif}
+h1,h2,h3,.brand,blockquote{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.2}
+h1{font-size:clamp(2.4rem,8vw,3.8rem);margin:28px 0 10px}
+h2{font-size:clamp(1.9rem,5vw,2.5rem);margin-bottom:22px}
+h3{font-size:1.4rem;color:var(--acc);margin-bottom:10px}
+.w{max-width:960px;margin:auto;padding:0 20px}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-block:14px}
+.brand{font-size:1.6rem;color:var(--ink);text-decoration:none}
+.lang button{background:none;border:0;padding:8px;font:500 .85rem Inter;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--acc);text-decoration:underline}
+section{padding:48px 0;text-align:center}
+.hero{padding-top:24px}
+.arch{width:min(100%,340px);margin:0 auto;padding:10px;border:1px solid var(--acc);border-radius:200px 200px 20px 20px}
+.arch img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;margin:0 auto;border-radius:190px 190px 12px 12px;background:var(--card)}
+blockquote{font-style:italic;font-weight:500;font-size:1.6rem;color:var(--acc);max-width:32ch;margin:24px auto 0}
+.card{background:var(--card);border-radius:18px;padding:24px}
+.caption{margin-top:14px;font-size:.92rem}
+.grid{display:grid;gap:20px;text-align:left}
+@media(min-width:760px){.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:repeat(2,1fr)}}
+figure{background:var(--card);border-radius:14px;padding:12px}
+figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center;border-radius:8px;background:#e5e0d6}
+figcaption{padding:12px 4px 2px;font-size:.92rem}
+.btn{display:inline-block;margin:8px 4px 0;padding:12px 24px;border:1px solid var(--acc);border-radius:40px;background:var(--acc);color:#fff;font:500 .95rem Inter;text-decoration:none;cursor:pointer}
+.ghost{background:none;color:var(--ink)}
+.btn:disabled{opacity:.7;cursor:default}
+#status{min-height:1.75em;color:var(--acc)}
+footer{text-align:center;padding:32px 0;font-size:.9rem}
+footer p{border:1px solid #8c7a5b66;border-radius:14px;padding:18px;margin-bottom:18px}
+footer a{color:var(--acc)}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="brand" href="index.html">MemoryQR</a><div class="lang"><button type="button" data-l="0">EN</button><button type="button" data-l="1">RU</button><button type="button" data-l="2">BY</button><button type="button" data-l="3">PL</button><button type="button" data-l="4">DE</button></div></div></header>
+<main class="w">
+<section class="hero">
+<div class="arch"><img src="demo2-portrait.jpg" data-alt="name" alt=""></div>
+<h1 data-t="name"></h1>
+<p data-t="dates"></p>
+<blockquote data-t="quote"></blockquote>
+</section>
+<section><h2 data-t="hVideo"></h2>
+<video controls muted playsinline preload="metadata" poster="demo2-portrait.jpg" src="demo2-tribute.mp4" style="width:100%; max-height:480px; border-radius:14px; background:#1c1c1c; display:block; margin:0 auto;"></video>
+<p class="caption" data-t="caption"></p>
+</section>
+<section><h2 data-t="hWords"></h2><div class="grid three">
+<article class="card"><h3 data-t="w1h"></h3><p data-t="w1"></p></article>
+<article class="card"><h3 data-t="w2h"></h3><p data-t="w2"></p></article>
+<article class="card"><h3 data-t="w3h"></h3><p data-t="w3"></p></article>
+</div></section>
+<section><h2 data-t="hPlaces"></h2><div class="grid two">
+<figure><img src="demo2-art.jpg" data-alt="c1" alt=""><figcaption data-t="c1"></figcaption></figure>
+<figure><img src="demo2-sea.jpg" data-alt="c2" alt=""><figcaption data-t="c2"></figcaption></figure>
+</div></section>
+<section class="card"><h2 data-t="hMemory"></h2>
+<p><span data-t="count"></span> <strong id="num">29</strong></p>
+<p id="status" role="status"></p>
+<button type="button" class="btn" id="flower"></button>
+<a class="btn ghost" href="https://www.google.com/maps" target="_blank" rel="noopener" data-t="route"></a>
+</section>
+</main>
+<footer class="w"><p data-t="note"></p><a href="index.html">© 2026 MemoryQR</a></footer>
+<script>
+// порядок: [EN, RU, BY, PL, DE]
+const D={
+name:['Elena Kowalska','Елена Ковальская','Алена Кавальская','Elena Kowalska','Elena Kowalska'],
+dates:['April 19, 1954 — November 8, 2024','19 апреля 1954 — 8 ноября 2024','19 красавіка 1954 — 8 лістапада 2024','19 kwietnia 1954 — 8 listopada 2024','19. April 1954 — 8. November 2024'],
+quote:['“The <strong>light</strong> she gave to people and to her watercolour landscapes still warms us every day.”','«<strong>Свет</strong>, который она дарила людям и акварельным пейзажам, продолжает согревать нас каждый день».','«<strong>Святло</strong>, якое яна дарыла людзям і акварэльным пейзажам, працягвае саграваць нас кожны дзень».','„<strong>Światło</strong>, które dawała ludziom i swoim akwarelowym pejzażom, wciąż nas codziennie ogrzewa”.','„Das <strong>Licht</strong>, das sie den Menschen und ihren Aquarelllandschaften schenkte, wärmt uns noch jeden Tag.“'],
+hVideo:['A video memory and moments brought to life','Видео-воспоминание и ожившие кадры','Відэа-ўспамін і ажыўшыя кадры','Wideo-wspomnienie i ożywione chwile','Eine Videoerinnerung und zum Leben erweckte Momente'],
+caption:['A memorial video made from the family archive and <strong>gently animated photographs</strong>.','Памятный видеоролик из семейного архива и <strong>бережно оживленных фотографий</strong>.','Памятны відэаролік з сямейнага архіва і <strong>беражліва ажыўленых фотаздымкаў</strong>.','Pamiątkowy film z rodzinnego archiwum i <strong>delikatnie animowanych zdjęć</strong>.','Ein Gedenkvideo aus dem Familienarchiv und <strong>behutsam animierten Fotografien</strong>.'],
+hWords:['Words from those close to her','Слова близких','Словы блізкіх','Słowa najbliższych','Worte der Nächsten'],
+w1h:['Anna, daughter','Анна, дочь','Ганна, дачка','Anna, córka','Anna, Tochter'],
+w1:['<strong>Mum</strong> taught me to notice beauty in simple things: the morning mist over the river, quiet town streets and a <strong>kind word said in time</strong>.','<strong>Мама</strong> учила меня замечать красоту в простых вещах: в утреннем тумане над рекой, тихих городских улочках и <strong>добром слове, сказанном вовремя</strong>.','<strong>Мама</strong> вучыла мяне заўважаць прыгажосць у простых рэчах: у ранішнім тумане над ракой, ціхіх гарадскіх вуліцах і <strong>добрым слове, сказаным своечасова</strong>.','<strong>Mama</strong> nauczyła mnie dostrzegać piękno w prostych rzeczach: w porannej mgle nad rzeką, cichych miejskich uliczkach i <strong>dobrym słowie powiedzianym na czas</strong>.','<strong>Mama</strong> lehrte mich, Schönheit in einfachen Dingen zu sehen: im Morgennebel über dem Fluss, in stillen Stadtstraßen und in einem <strong>rechtzeitig gesagten freundlichen Wort</strong>.'],
+w2h:['Maxim, grandson','Максим, внук','Максім, унук','Maksym, wnuk','Maxim, Enkel'],
+w2:['I remember summer holidays on the veranda, <strong>Grandma Elena’s</strong> watercolour lessons and the smell of her <strong>warm apple pie</strong>.','Помню летние каникулы на веранде, уроки акварели от <strong>бабушки Елены</strong> и аромат ее <strong>теплого яблочного пирога</strong>.','Помню летнія канікулы на верандзе, урокі акварэлі ад <strong>бабулі Алены</strong> і водар яе <strong>цёплага яблычнага пірага</strong>.','Pamiętam letnie wakacje na werandzie, lekcje akwareli u <strong>babci Eleny</strong> i zapach jej <strong>ciepłej szarlotki</strong>.','Ich erinnere mich an Sommerferien auf der Veranda, die Aquarellstunden bei <strong>Oma Elena</strong> und den Duft ihres <strong>warmen Apfelkuchens</strong>.'],
+w3h:['Friends and colleagues','Друзья и коллеги','Сябры і калегі','Przyjaciele i współpracownicy','Freunde und Kollegen'],
+w3:['<strong>Elena</strong> was a gifted <strong>restoration architect</strong>. She knew how to support others and had a remarkably generous heart.','<strong>Елена</strong> была талантливым <strong>архитектором-реставратором</strong>. Она умела поддержать и отличалась невероятной душевной щедростью.','<strong>Алена</strong> была таленавітым <strong>архітэктарам-рэстаўратарам</strong>. Яна ўмела падтрымаць і вылучалася неверагоднай душэўнай шчодрасцю.','<strong>Elena</strong> była utalentowaną <strong>architektką-restauratorką</strong>. Umiała wspierać innych i miała niezwykle hojne serce.','<strong>Elena</strong> war eine begabte <strong>Restaurierungsarchitektin</strong>. Sie wusste, wie man andere unterstützt, und hatte ein außergewöhnlich großzügiges Herz.'],
+hPlaces:['Favourite places and moments','Любимые места и мгновения','Любімыя месцы і імгненні','Ulubione miejsca i chwile','Lieblingsorte und Momente'],
+c1:['Her workplace by the window: <strong>watercolour sketches</strong> and brushes','Ее рабочее место у окна: <strong>акварельные этюды</strong> и кисти','Яе працоўнае месца каля акна: <strong>акварэльныя эцюды</strong> і пэндзлі','Jej miejsce pracy przy oknie: <strong>szkice akwarelowe</strong> i pędzle','Ihr Arbeitsplatz am Fenster: <strong>Aquarellskizzen</strong> und Pinsel'],
+c2:['The autumn <strong>Baltic shore</strong>, her favourite place for quiet walks and inspiration','Осенний берег <strong>Балтики</strong> — ее любимое место для тихих прогулок и вдохновения','Восеньскі бераг <strong>Балтыкі</strong> — яе любімае месца для ціхіх прагулак і натхнення','Jesienny brzeg <strong>Bałtyku</strong> — jej ulubione miejsce na ciche spacery i natchnienie','Die herbstliche <strong>Ostseeküste</strong> — ihr Lieblingsort für stille Spaziergänge und Inspiration'],
+hMemory:['Memory and route','Память и маршрут','Памяць і маршрут','Pamięć i trasa','Gedenken und Route'],
+count:['Flowers of memory:','Цветов памяти:','Кветак памяці:','Kwiatów pamięci:','Blumen des Gedenkens:'],
+leave:['Leave a flower of memory','Оставить цветок памяти','Пакінуць кветку памяці','Zostaw kwiat pamięci','Eine Blume des Gedenkens hinterlassen'],
+left:['Flower left','Цветок оставлен','Кветка пакінута','Kwiat zostawiony','Blume hinterlassen'],
+route:['Route on the map','Маршрут на карте','Маршрут на карце','Trasa na mapie','Route auf der Karte'],
+note:['A sample MemoryQR page. All names, dates and materials here are fictional and created for demonstration only.','Пример оформления страницы MemoryQR. Все имена, даты и материалы на этой странице являются художественным вымыслом и созданы исключительно для демонстрации.','Прыклад афармлення старонкі MemoryQR. Усе імёны, даты і матэрыялы на гэтай старонцы з’яўляюцца мастацкім вымыслам і створаны выключна для дэманстрацыі.','Przykładowa strona MemoryQR. Wszystkie imiona, daty i materiały na tej stronie są fikcyjne i służą wyłącznie demonstracji.','Beispielseite von MemoryQR. Alle Namen, Daten und Materialien auf dieser Seite sind frei erfunden und dienen nur der Demonstration.']
+};
+const $=s=>document.querySelector(s);
+const _L=['en','ru','be','pl','de'];
+let lang=1;
+try{
+  const u=new URLSearchParams(location.search).get('lang');
+  const s=localStorage.getItem('memoryqr_lang');
+  if(u && _L.indexOf(u)>=0) lang=_L.indexOf(u);
+  else if(s && _L.indexOf(s)>=0) lang=_L.indexOf(s);
+}catch(e){}
+let left=false;
+const t=k=>D[k][lang];
+const plain=s=>s.replace(/<[^>]+>/g,'');
+function render(){
+document.documentElement.lang=_L[lang];
+document.title=t('name')+' — MemoryQR';
+document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=t(e.dataset.t));
+document.querySelectorAll('[data-alt]').forEach(e=>e.alt=plain(t(e.dataset.alt)));
+document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===lang));
+$('#flower').textContent=t(left?'left':'leave');
+$('#status').textContent=left?'✿ '+t('left'):'';
+}
+$('#flower').onclick=()=>{
+left=true;
+$('#num').textContent=30;
+$('#flower').disabled=true;
+render();
+};
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{
+  lang=+b.dataset.l;
+  try{localStorage.setItem('memoryqr_lang',_L[lang])}catch(e){}
+  render();
+});
+render();
+</script>
+</body>
+</html>
