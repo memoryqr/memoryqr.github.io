@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Victor turns 70 — MemoryQR</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF4E4;--card:#F3E6C8;--ink:#2C2C2C;--bur:#7A1F36;--gold:#B8923C}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.75 Inter,system-ui,sans-serif}
+h1,h2,h3,.age{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.2}
+h1{font-size:clamp(2.4rem,8vw,3.6rem);margin:20px 0 6px;color:var(--bur)}
+h2{font-size:clamp(1.8rem,5vw,2.4rem);margin-bottom:22px;text-align:center;color:var(--bur)}
+.w{max-width:800px;margin:auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 0;flex-wrap:wrap}
+.top a{color:var(--bur);text-decoration:none;font-weight:500}
+.lang button{background:none;border:0;padding:8px 6px;font:500 .85rem Inter;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--bur);text-decoration:underline;font-weight:600}
+section{padding:40px 0}
+.hero{text-align:center}
+.arch{width:min(100%,330px);margin:auto;padding:10px;border:2px solid var(--gold);border-radius:200px 200px 20px 20px}
+.arch img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:190px 190px 12px 12px;background:var(--card)}
+.age{font-size:4.2rem;color:var(--gold);line-height:1;margin-top:18px}
+.sub{color:var(--bur)}
+.events{list-style:none;border-left:3px solid var(--gold);margin-left:10px}
+.events li{position:relative;padding:0 0 22px 26px}
+.events li::before{content:"";position:absolute;left:-10px;top:7px;width:16px;height:16px;transform:rotate(45deg);background:var(--bur)}
+.events b{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--bur)}
+.wall{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.note{background:#fff;border:1px solid var(--gold);border-radius:14px;padding:18px;box-shadow:0 8px 24px #7a1f3615}
+.note b{display:block;color:var(--bur);margin-bottom:6px}
+.note p{font-style:italic}
+.add{margin-top:24px;background:var(--card);border-radius:18px;padding:22px;display:grid;gap:12px}
+.add label{font-size:.9rem}
+.add input,.add textarea{width:100%;margin-top:4px;padding:12px;border:1px solid #d9c9a2;border-radius:10px;background:#fff;font:inherit}
+.small{font-size:.8rem;opacity:.8}
+.card{background:var(--card);border-radius:18px;padding:24px;text-align:center}
+.gallery{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;border:4px solid #fff;background:var(--card)}
+.gallery p{font-size:.9rem;margin-top:6px}
+.btn{display:inline-block;margin:6px 4px 0;padding:12px 24px;border:1px solid var(--bur);border-radius:40px;background:var(--bur);color:#fff;font:500 .95rem Inter;cursor:pointer;text-decoration:none}
+.btn:active{transform:scale(.97)}
+.player{display:flex;align-items:center;gap:12px;margin-top:14px}
+.player input{flex:1;min-width:0;accent-color:var(--bur)}
+.player .btn{margin:0;min-width:104px}
+.time{font-size:.85rem;min-width:84px;text-align:right}
+.react{text-align:center}.react strong{font-size:1.4rem;color:var(--bur)}
+.cta{text-align:center;background:var(--bur);color:#fff;border-radius:20px;padding:34px 20px}
+.cta h2{color:#fff;margin-bottom:14px}.cta .btn{background:#fff;color:var(--bur);border-color:#fff}
+footer{text-align:center;padding:28px 0;font-size:.85rem}
+@media(prefers-reduced-motion:reduce){.btn:active{transform:none}}
+</style>
+</head>
+<body>
+<div class="w top"><a href="index.html" data-t="back"></a><div class="lang"><button type="button" data-l="0">EN</button><button type="button" data-l="1">RU</button><button type="button" data-l="2">BY</button><button type="button" data-l="3">PL</button><button type="button" data-l="4">DE</button></div></div>
+<main class="w">
+<section class="hero"><div class="arch"><img src="demo8-main.jpg" data-alt="title" alt=""></div><div class="age">70</div><h1 data-t="title"></h1><p class="sub" data-t="sub"></p></section>
+<section><h2 data-t="hEvents"></h2><ol class="events">
+<li><b data-t="e1"></b><br><span data-t="e1t"></span></li>
+<li><b data-t="e2"></b><br><span data-t="e2t"></span></li>
+<li><b data-t="e3"></b><br><span data-t="e3t"></span></li>
+<li><b data-t="e4"></b><br><span data-t="e4t"></span></li>
+<li><b data-t="e5"></b><br><span data-t="e5t"></span></li>
+</ol></section>
+<section><h2 data-t="hWall"></h2><div class="wall" id="wall"></div>
+<form class="add" id="form">
+<label><span data-t="fName"></span><input id="fn" maxlength="40" required></label>
+<label><span data-t="fText"></span><textarea id="ft" rows="3" maxlength="300" required></textarea></label>
+<button class="btn" data-t="fAdd"></button><p class="small" data-t="fNote"></p>
+</form></section>
+<section><h2 data-t="hGal"></h2><div class="gallery">
+<figure><img src="demo8-1.jpg" data-alt="g1" alt="" loading="lazy"><p data-t="g1"></p></figure>
+<figure><img src="demo8-2.jpg" data-alt="g2" alt="" loading="lazy"><p data-t="g2"></p></figure>
+</div></section>
+<section class="card"><h2 data-t="hMusic"></h2>
+<audio id="au" src="birthday.mp3" preload="metadata"></audio>
+<div class="player"><button type="button" class="btn" id="play"></button><input type="range" id="bar" min="0" max="100" value="0" step=".1" aria-label="Progress"><span class="time" id="time">0:00</span></div>
+<p id="aerr" role="status" hidden></p>
+</section>
+<section class="react"><p><span data-t="cong"></span> <strong id="n">0</strong></p><button type="button" class="btn" id="hug" data-t="send"></button></section>
+<section class="cta"><h2 data-t="ctaH"></h2><a class="btn" href="index.html#contacts" data-t="ctaB"></a></section>
+</main>
+<footer class="w" data-t="note"></footer>
+<script>
+// порядок: [EN, RU, BY, PL, DE]
+const D={
+back:['← Home','← На главную','← На галоўную','← Strona główna','← Startseite'],
+title:['Victor’s 70th birthday','Юбилей Виктора: 70 лет','Юбілей Віктара: 70 гадоў','70. urodziny Wiktora','Viktors 70. Geburtstag'],
+sub:['A life of music, books and good company · born December 21, 1956','Жизнь, полная музыки, книг и хорошей компании · родился 21 декабря 1956','Жыццё, поўнае музыкі, кніг і добрай кампаніі · нарадзіўся 21 снежня 1956','Życie pełne muzyki, książek i dobrego towarzystwa · urodzony 21 grudnia 1956','Ein Leben voller Musik, Bücher und guter Gesellschaft · geboren am 21. Dezember 1956'],
+hEvents:['Bright moments of a life','Яркие события жизни','Яркія падзеі жыцця','Jasne chwile życia','Helle Momente eines Lebens'],
+e1:['1956 · Born by the sea','1956 · Родился у моря','1956 · Нарадзіўся каля мора','1956 · Urodził się nad morzem','1956 · Am Meer geboren'],
+e1t:['A winter morning, a small harbour town, a very loud first cry.','Зимнее утро, маленький портовый городок и очень громкий первый крик.','Зімовая раніца, маленькі партовы гарадок і вельмі гучны першы крык.','Zimowy poranek, małe portowe miasto i bardzo głośny pierwszy krzyk.','Ein Wintermorgen, ein kleiner Hafenort und ein sehr lauter erster Schrei.'],
+e2:['1975 · The first guitar','1975 · Первая гитара','1975 · Першая гітара','1975 · Pierwsza gitara','1975 · Die erste Gitarre'],
+e2t:['Bought with his first salary. Three chords, and half the street singing along.','Куплена на первую зарплату. Три аккорда, и половина улицы подпевает.','Куплена на першую зарплату. Тры акорды, і палова вуліцы падпявае.','Kupiona z pierwszej pensji. Trzy akordy i pół ulicy śpiewa razem.','Vom ersten Gehalt gekauft. Drei Akkorde, und die halbe Straße sang mit.'],
+e3:['1980 · Wedding with Elena','1980 · Свадьба с Еленой','1980 · Вяселле з Аленай','1980 · Ślub z Heleną','1980 · Hochzeit mit Elena'],
+e3t:['A small table, many guests and a dance that lasted until sunrise.','Маленький стол, много гостей и танцы до самого рассвета.','Маленькі стол, шмат гасцей і танцы да самага світання.','Mały stół, wielu gości i tańce do świtu.','Ein kleiner Tisch, viele Gäste und ein Tanz bis zum Sonnenaufgang.'],
+e4:['1992 · His own bookshop','1992 · Свой книжный магазин','1992 · Свая кніжная крама','1992 · Własna księgarnia','1992 · Die eigene Buchhandlung'],
+e4t:['A tiny shop where every customer left with a book and a story.','Крошечный магазин, из которого каждый уходил с книгой и историей.','Крохатная крама, з якой кожны сыходзіў з кнігай і гісторыяй.','Maleńki sklep, z którego każdy wychodził z książką i historią.','Ein winziger Laden, aus dem jeder mit einem Buch und einer Geschichte ging.'],
+e5:['2026 · Seventy, and still singing','2026 · Семьдесят, и он все еще поет','2026 · Семдзесят, і ён усё яшчэ спявае','2026 · Siedemdziesiąt lat i wciąż śpiewa','2026 · Siebzig und noch immer singend'],
+e5t:['Four grandchildren, a full house and the same guitar.','Четверо внуков, полный дом гостей и та же гитара.','Чацвёра ўнукаў, поўны дом гасцей і тая ж гітара.','Czworo wnuków, pełny dom gości i ta sama gitara.','Vier Enkel, ein volles Haus und dieselbe Gitarre.'],
+hWall:['Wall of warm words','Стена теплых слов','Сцяна цёплых слоў','Ściana ciepłych słów','Wand der warmen Worte'],
+w1n:['Maria · Warsaw','Мария · Варшава','Марыя · Варшава','Maria · Warszawa','Maria · Warschau'],
+w1t:['Happy 70th! Your songs at every family table are the best gift you ever gave us.','С 70-летием! Твои песни за каждым семейным столом — лучший подарок, который ты нам сделал.','З 70-годдзем! Твае песні за кожным сямейным сталом — лепшы падарунак, які ты нам зрабіў.','Wszystkiego najlepszego z okazji 70. urodzin! Twoje piosenki przy rodzinnym stole to najlepszy prezent, jaki nam dałeś.','Alles Gute zum 70.! Deine Lieder an jedem Familientisch sind das schönste Geschenk, das du uns gemacht hast.'],
+w2n:['Hans · Berlin','Ганс · Берлин','Ганс · Берлін','Hans · Berlin','Hans · Berlin'],
+w2t:['Fifty years of friendship and not one dull evening. To many more!','Пятьдесят лет дружбы и ни одного скучного вечера. За новые годы!','Пяцьдзясят гадоў сяброўства і ніводнага сумнага вечара. За новыя гады!','Pięćdziesiąt lat przyjaźni i ani jednego nudnego wieczoru. Za kolejne lata!','Fünfzig Jahre Freundschaft und kein einziger langweiliger Abend. Auf noch viele!'],
+w3n:['Anna · Vilnius','Анна · Вильнюс','Ганна · Вільня','Anna · Wilno','Anna · Vilnius'],
+w3t:['Dear Victor, your bookshop taught me to read for pleasure. Thank you, and many happy returns!','Дорогой Виктор, твой магазин научил меня читать для удовольствия. Спасибо и долгих лет жизни!','Дарагі Віктар, твая крама навучыла мяне чытаць дзеля задавальнення. Дзякуй і доўгіх гадоў жыцця!','Drogi Wiktorze, Twoja księgarnia nauczyła mnie czytać dla przyjemności. Dziękuję i stu lat!','Lieber Viktor, dein Buchladen hat mich das Lesen aus Freude gelehrt. Danke und alles Gute!'],
+w4n:['Tom · Chicago','Том · Чикаго','Том · Чыкага','Tomek · Chicago','Tom · Chicago'],
+w4t:['Grandpa, we are far away, but we sang your song at breakfast today. Hugs from across the ocean!','Дедушка, мы далеко, но сегодня за завтраком пели твою песню. Обнимаем через океан!','Дзядуля, мы далёка, але сёння за сняданкам пелі тваю песню. Абдымаем праз акіян!','Dziadku, jesteśmy daleko, ale dziś przy śniadaniu śpiewaliśmy Twoją piosenkę. Ściskamy przez ocean!','Opa, wir sind weit weg, aber heute beim Frühstück haben wir dein Lied gesungen. Umarmungen über den Ozean!'],
+fName:['Your name','Ваше имя','Ваша імя','Twoje imię','Ihr Name'],
+fText:['Your warm words','Ваши теплые слова','Вашы цёплыя словы','Twoje ciepłe słowa','Ihre warmen Worte'],
+fAdd:['Add to the wall','Добавить на стену','Дадаць на сцяну','Dodaj na ścianę','An die Wand hängen'],
+fNote:['In this demo, new words are saved only in your browser.','В этом демо новые слова сохраняются только в вашем браузере.','У гэтым дэма новыя словы захоўваюцца толькі ў вашым браўзеры.','W tym demo nowe słowa zapisują się tylko w Twojej przeglądarce.','In dieser Demo werden neue Worte nur in Ihrem Browser gespeichert.'],
+hGal:['Favourite photographs','Любимые фотографии','Любімыя фота','Ulubione zdjęcia','Lieblingsfotos'],
+g1:['Playing at a family dinner','Музыка на семейном ужине','Музыка на сямейнай вячэры','Muzyka podczas rodzinnej kolacji','Musik beim Familienessen'],
+g2:['In front of the bookshop, 1992','У книжного магазина, 1992','Ля кніжнай крамы, 1992','Przed księgarnią, 1992','Vor der Buchhandlung, 1992'],
+hMusic:['His favourite song','Его любимая песня','Яго любімая песня','Jego ulubiona piosenka','Sein Lieblingslied'],
+play:['Play','Слушать','Слухаць','Odtwórz','Abspielen'],
+pause:['Pause','Пауза','Паўза','Pauza','Pause'],
+aerr:['The audio file is not available yet.','Аудиофайл пока недоступен.','Аўдыяфайл пакуль недаступны.','Plik audio jest chwilowo niedostępny.','Die Audiodatei ist noch nicht verfügbar.'],
+cong:['Congratulations sent:','Поздравлений отправлено:','Віншаванняў адпраўлена:','Wysłane życzenia:','Gesendete Glückwünsche:'],
+send:['Send hugs and congratulate on the birthday 🎉','Отправить объятия и поздравить с днём рождения 🎉','Адправіць абдымкі і павіншаваць з днём нараджэння 🎉','Wyślij uściski i złóż życzenia urodzinowe 🎉','Umarmungen senden und zum Geburtstag gratulieren 🎉'],
+ctaH:['Want to create a page like this with a QR code?','Хотите создать такую же страницу по QR-коду?','Хочаце стварыць такую ж старонку па QR-кодзе?','Chcesz stworzyć taką stronę z kodem QR?','Möchten Sie eine solche Seite mit QR-Code erstellen?'],
+ctaB:['Learn more','Узнать больше','Даведацца больш','Dowiedz się więcej','Mehr erfahren'],
+note:['A sample MemoryQR page. All names, dates and materials are fictional and made for demonstration only.','Пример страницы MemoryQR. Все имена, даты и материалы вымышлены и созданы для демонстрации.','Прыклад старонкі MemoryQR. Усе імёны, даты і матэрыялы выдуманыя і створаны для дэманстрацыі.','Przykładowa strona MemoryQR. Wszystkie imiona, daty i materiały są fikcyjne i służą wyłącznie prezentacji.','Beispielseite von MemoryQR. Alle Namen, Daten und Materialien sind frei erfunden und dienen nur der Demonstration.']
+};
+const $=s=>document.querySelector(s);
+let lang=0;
+const t=k=>D[k][lang];
+const au=$('#au');
+function fmt(x){x=Math.floor(x||0);return Math.floor(x/60)+':'+String(x%60).padStart(2,'0')}
+function store(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
+function save(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+let cong=+store('demo8-cong',112);
+let mine=[];
+try{mine=JSON.parse(store('demo8-wall','[]'));if(!Array.isArray(mine))mine=[]}catch(e){mine=[]}
+function note(name,text){
+const d=document.createElement('div');d.className='note';
+const b=document.createElement('b');b.textContent=name;
+const p=document.createElement('p');p.textContent=text;
+d.append(b,p);return d;
+}
+function wall(){
+const el=$('#wall');el.textContent='';
+[1,2,3,4].forEach(n=>el.append(note(t('w'+n+'n'),t('w'+n+'t'))));
+mine.forEach(m=>el.append(note(m.n,m.t)));
+}
+function render(){
+document.documentElement.lang=['en','ru','be','pl','de'][lang];
+document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+document.querySelectorAll('[data-alt]').forEach(e=>e.alt=t(e.dataset.alt));
+document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===lang));
+document.title=t('title')+' — MemoryQR';
+$('#play').textContent=t(au.paused?'play':'pause');
+$('#aerr').textContent=t('aerr');
+$('#n').textContent=cong;
+wall();
+}
+$('#form').onsubmit=e=>{
+e.preventDefault();
+const n=$('#fn').value.trim(),x=$('#ft').value.trim();
+if(!n||!x)return;
+mine.push({n:n.slice(0,40),t:x.slice(0,300)});
+save('demo8-wall',JSON.stringify(mine.slice(-20)));
+e.target.reset();wall();
+};
+$('#play').onclick=()=>{au.paused?au.play().catch(()=>{$('#aerr').hidden=false}):au.pause()};
+au.onplay=au.onpause=render;
+au.onerror=()=>{$('#aerr').hidden=false};
+au.ontimeupdate=()=>{if(au.duration)$('#bar').value=au.currentTime/au.duration*100;$('#time').textContent=fmt(au.currentTime)+' / '+fmt(au.duration)};
+au.onended=()=>{$('#bar').value=0;render()};
+$('#bar').oninput=e=>{if(au.duration)au.currentTime=au.duration*e.target.value/100};
+$('#hug').onclick=()=>{cong++;save('demo8-cong',cong);$('#n').textContent=cong};
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lang=+b.dataset.l;render()});
+render();
+</script>
+</body>
+</html>
