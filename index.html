@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MemoryQR — Живая история любви, семьи и светлой памяти по QR-коду | Цифровая страница памяти, QR-код на памятник, капсула времени</title>
+<link rel="icon" type="image/png" href="favicon.png?v=2">
+<link rel="apple-touch-icon" href="favicon.png?v=2">
+<meta name="description" content="MemoryQR — персональная цифровая страница памяти и капсула времени по QR-коду: фото, видео, голос, любимая мелодия, семейное древо и карта памятных мест. QR-код на памятник, мемориальную табличку, свадебный альбом, жетон питомца, детскую капсулу времени или подарочную открытку.">
+<meta name="keywords" content="QR-код на памятник, цифровая страница памяти, мемориальный QR-код, страница памяти QR код, QR код на памятник, капсула времени, подарок по QR-коду, семейное древо, QR-жетон для питомца, свадебная капсула, книга воспоминаний, цифровой мемориал, оживление фото нейросетью, QR memorial, digital memorial page, QR code headstone, columbarium, time capsule, QR gift, genealogy, страница памяти, цифровой мемориал на памятник, старонка памяці QR, strona pamięci kod QR, digitale Gedenkseite QR Code">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MemoryQR — Живая история любви, семьи и светлой памяти по QR-коду">
+<meta property="og:description" content="Самые дорогие моменты и голоса близких не должны теряться во времени. Персональная страница с фото, видео, любимой мелодией, семейным древом и картой памятных мест открывается в одно касание камеры.">
+<meta property="og:url" content="https://memoryqr.github.io/">
+<meta property="og:image" content="https://memoryqr.github.io/site-qr.png">
+<meta property="og:image:alt" content="MemoryQR QR code">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="be_BY">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MemoryQR — Живая история любви, семьи и светлой памяти по QR-коду">
+<meta name="twitter:description" content="Персональная страница памяти и капсула времени по QR-коду: фото, видео, голос, мелодия, семейное древо и карта памятных мест.">
+<meta name="twitter:image" content="https://memoryqr.github.io/site-qr.png">
+<link rel="canonical" href="https://memoryqr.github.io/">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://memoryqr.github.io/#website",
+      "url": "https://memoryqr.github.io/",
+      "name": "MemoryQR",
+      "description": "Персональные цифровые страницы памяти и капсулы времени по QR-коду: фото, видео, голос, любимая мелодия, семейное древо и карта памятных мест.",
+      "inLanguage": ["ru", "en", "be", "pl", "de"],
+      "publisher": {
+        "@type": "Organization",
+        "name": "MemoryQR",
+        "email": "me.memoryqr@gmail.com",
+        "url": "https://memoryqr.github.io/"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://memoryqr.github.io/#service",
+      "name": "MemoryQR — цифровая страница памяти и капсула времени по QR-коду",
+      "serviceType": "Digital memorial page / QR time capsule",
+      "provider": {
+        "@type": "Organization",
+        "name": "MemoryQR",
+        "email": "me.memoryqr@gmail.com",
+        "url": "https://memoryqr.github.io/"
+      },
+      "areaServed": "Worldwide",
+      "availableLanguage": ["ru", "en", "be", "pl", "de"],
+      "description": "Создание персональных цифровых страниц памяти и капсул времени, открываемых по QR-коду на памятнике, мемориальной табличке, в свадебном альбоме, на жетоне питомца, в детской капсуле времени или подарочной открытке.",
+      "url": "https://memoryqr.github.io/",
+      "image": "https://memoryqr.github.io/site-qr.png",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "price": "0",
+        "description": "Индивидуальный расчёт стоимости после получения заявки"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{--bg:#FAF9F6;--card:#F2EFE9;--ink:#2C2C2C;--acc:#8C7A5B;--line:#E5E0D8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--ink);font:1rem/1.7 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.brand{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.15}
+h1{font-size:clamp(2.3rem,6vw,4rem)}h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:20px}h3{font-size:1.55rem;margin-bottom:8px}
+a{color:inherit}
+.w{max-width:1120px;margin:auto;padding:0 24px}
+section{padding:72px 0}
+section+section{border-top:1px solid var(--line)}
+header{position:sticky;top:0;background:rgba(250,249,246,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+header .w{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-block:14px}
+.brand{display:flex;align-items:center;gap:8px;font-size:1.6rem;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;order:3;width:100%}nav a{text-decoration:none;font-size:.9rem;transition:color .2s}nav a:hover{color:var(--acc)}
+.lang{display:flex;gap:4px}
+.lang button{border:0;background:none;padding:6px 8px;cursor:pointer;color:var(--ink);font:500 .85rem Inter;border-radius:8px}
+.lang button[aria-pressed=true]{color:#fff;background:var(--acc)}
+@media(min-width:900px){nav{order:0;width:auto}}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:stretch}
+.hero{align-items:center;gap:36px}.hero p{margin:22px 0 30px;max-width:54ch}
+.photo{min-height:240px;border-radius:24px;background:var(--card) center/cover;box-shadow:0 20px 50px #8c7a5b2e}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--acc);border-radius:40px;padding:12px 24px;background:var(--acc);color:#fff;text-decoration:none;cursor:pointer;font:500 .95rem Inter;margin:0 8px 10px 0;transition:opacity .2s}
+.btn:hover{opacity:.9}
+.ghost{background:none;color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+.card svg{width:36px;height:36px;fill:none;stroke:var(--acc);stroke-width:1.4;margin-bottom:12px}
+.card .photo{margin-bottom:18px}
+.intro{max-width:65ch;margin-bottom:32px}
+.b2b{margin-top:32px;padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:center;font:600 1.35rem 'Cormorant Garamond',serif;color:var(--acc)}
+.steps{font-size:1.15rem;text-align:center}.steps .card{align-items:center}.steps svg{width:64px;height:64px}
+dialog{margin:auto;width:min(640px,92vw);max-height:85vh;border:0;border-radius:18px;padding:32px;background:var(--bg);color:var(--ink);box-shadow:0 20px 50px #0003}
+dialog::backdrop{background:#2c2c2c66}dialog p{margin:14px 0}
+.mail{display:block;font-size:1.2rem;font-weight:500;color:var(--acc);margin:24px 0 16px;overflow-wrap:anywhere}
+label{display:block;margin-bottom:14px;font-size:.9rem}
+input:not([type=checkbox]),select,textarea{width:100%;margin-top:6px;padding:12px;border:1px solid #d8d1c4;border-radius:10px;background:#fff;font:inherit}
+.check{display:flex;gap:10px;align-items:flex-start;cursor:pointer}.check input{margin-top:5px}
+#status{color:var(--acc);font-weight:500;margin-top:8px}
+footer{background:var(--card);border-top:1px solid var(--line);margin-top:40px;padding:32px 0;font-size:.9rem}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
+@media(max-width:700px){section{padding:48px 0}.card{padding:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+section.w{padding:72px 24px}
+h2,.intro{text-align:center;margin-inline:auto}
+.grid{grid-template-columns:minmax(0,1fr)}
+.card{background:#FFF;justify-content:space-between}
+.card .btn{align-self:flex-start;margin:18px 0 0}
+.steps .card{justify-content:flex-start}.steps .card .btn{align-self:center}
+.box{background:#F2EFE9;border:1.5px solid #8C7A5B;border-radius:24px;padding:48px 40px;box-shadow:0 20px 50px rgba(140,122,91,.12);gap:0}
+.box>div{text-align:center;padding:0 0 32px;min-width:0}
+.box form.card{border-radius:16px;padding:28px;min-width:0}
+.box form .btn{align-self:stretch;margin:0}
+@media(min-width:768px){
+#sGrid,#aGrid,#gGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hero,.box{grid-template-columns:repeat(2,minmax(0,1fr))}
+.box>div{padding:0 40px 0 0;border-right:1px solid #D8D1C4;align-self:stretch;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.box form.card{margin-left:40px}}
+@media(min-width:1000px){header .w{display:grid;grid-template-columns:1fr auto 1fr}header nav{order:0;width:auto}}
+@media(max-width:767px){.w,section.w{padding-inline:20px}section.w{padding-block:48px}.box{padding:24px 16px}.box form.card{padding:20px}}
+
+/* --- Hero visual: warm rounded panel with QR (NO arch, NO headstone) --- */
+.hero-visual{
+  position:relative;
+  width:100%;
+  max-width:440px;
+  justify-self:center;
+  padding:56px 32px 44px;
+  border-radius:32px;
+  background:linear-gradient(180deg,#FFF9EE 0%,#F7EFE0 55%,#EFE4D0 100%);
+  border:1px solid #E5E0D8;
+  box-shadow:0 30px 60px rgba(140,122,91,.22), inset 0 0 70px rgba(255,236,200,.55);
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;
+}
+.hero-visual::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 50% 22%, rgba(255,214,150,.6), transparent 60%)}
+.hv-branch{position:absolute;width:150px;height:150px;opacity:.5;pointer-events:none;color:#8C7A5B}
+.hv-branch.tl{top:-6px;left:-10px;transform:rotate(-25deg)}
+.hv-branch.br{bottom:-6px;right:-10px;transform:rotate(155deg)}
+.hv-card{position:relative;z-index:2;background:#FFFDF8;border:2px solid #8C7A5B;border-radius:22px;
+  padding:18px 18px 14px;box-shadow:0 14px 34px rgba(140,122,91,.28);text-align:center}
+.hv-card img{display:block;width:min(230px,60vw);height:auto;border-radius:12px;margin:0 auto}
+.hv-card .cap{margin-top:12px;font:500 .82rem Inter,system-ui,sans-serif;color:#5E5B55;letter-spacing:.2px;line-height:1.35}
+.hv-card .cap strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:#2C2C2C;letter-spacing:0;margin-bottom:3px}
+@media(max-width:767px){.hero-visual{padding:36px 20px 28px}.hv-branch{width:100px;height:100px}}
+
+/* --- Demo cards: horizontal 4x2 on desktop, 1 col on phone --- */
+#demos .grid{grid-template-columns:minmax(0,1fr)}
+@media(min-width:640px){#demos .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){#demos .grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#demos .card{padding:18px}
+#demos .card .photo{min-height:140px;border-radius:14px;margin-bottom:14px}
+#demos .card h3{font-size:1.15rem}
+#demos .card p{font-size:.92rem}
+#demos .card .btn{align-self:flex-start;margin:14px 0 0;padding:9px 18px;font-size:.85rem}
+
+/* --- FAQ --- */
+.faq{max-width:820px;margin:0 auto}
+.faq details{background:#FFF;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+.faq summary{cursor:pointer;font:600 1.15rem 'Cormorant Garamond',serif;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:Inter,sans-serif;font-size:1.4rem;color:var(--acc);line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin-top:10px;color:#4a4a4a}
+.mailrow{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin:22px 0 8px}
+.mailrow .btn{margin:0}
+
+/* --- a11y / contacts additions --- */
+[hidden]{display:none!important}
+.skip{position:absolute;left:12px;top:-80px;background:#000;color:#fff;padding:12px 18px;border-radius:8px;z-index:100}.skip:focus{top:12px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #0B57D0;outline-offset:3px;box-shadow:0 0 0 6px #fff}
+.hright{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-end}
+.lang button{min-width:44px;min-height:44px}
+.a11y-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border:1.5px solid var(--acc);border-radius:40px;background:#fff;color:var(--ink);font:500 .85rem Inter,sans-serif;cursor:pointer}
+.a11y-btn[aria-expanded=true]{background:var(--ink);color:#fff}
+.a11y-nav{display:inline-flex}
+@media(min-width:900px){.a11y-nav{display:none}}
+@media(min-width:1000px){header .hright{justify-self:end}}
+.actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;width:100%;margin:6px 0 4px}
+.actions .btn{margin:0;min-height:48px}
+.btn.tg{background:#1B7FB3;border-color:#1B7FB3;color:#fff;gap:8px}
+.btn.tg svg{width:20px;height:20px;fill:#fff;stroke:none;margin:0}
+@media(max-width:767px){.actions{flex-direction:column}.actions .btn{width:100%}}
+.a11y-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--acc);border-radius:40px;font-size:.8125rem;color:#3d3b37;background:#fff}
+.a11y-badge svg{width:18px;height:18px;flex:none}
+#a11yPanel{position:fixed;z-index:60;background:#fff;color:#2C2C2C;border:2px solid #2C2C2C;box-shadow:0 10px 40px #0004;left:0;right:0;bottom:0;max-height:88vh;overflow:auto;border-radius:20px 20px 0 0;padding:16px}
+.ap-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.ap-head h2{margin:0;font-size:1.5rem;text-align:left}
+.ap-close{min-width:48px;min-height:48px;border:2px solid #2C2C2C;border-radius:12px;background:#fff;color:#2C2C2C;font-size:1.3rem;cursor:pointer}
+.ap-body{display:flex;flex-direction:column;gap:14px}
+.ap-g{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ap-l{flex:1 0 100%;font-weight:600;font-size:.9rem}
+.ab{flex:1 1 calc(50% - 8px);min-width:44px;min-height:48px;padding:8px 12px;border:2px solid #2C2C2C;border-radius:12px;background:#fff;color:#2C2C2C;font:500 .9rem Inter,sans-serif;cursor:pointer}
+.ab[aria-pressed=true]{background:#2C2C2C;color:#fff}
+#aMsg{min-height:1.2em;font-size:.9rem}
+@media(min-width:768px){
+#a11yPanel{top:0;bottom:auto;max-height:none;overflow:visible;border-radius:0;padding:10px 24px}
+.ap-head{margin-bottom:4px}.ap-head h2{font-size:1.2rem}
+.ap-body{flex-direction:row;flex-wrap:wrap;gap:8px 28px}
+.ap-g{flex-wrap:nowrap}.ap-l{flex:0 0 auto}
+.ab{flex:0 1 auto;min-height:44px;padding:6px 12px;font-size:.85rem}
+html.ap-open header{top:var(--aph,0)}
+html.ap-open body{padding-top:var(--aph,0)}
+html.ap-open{scroll-padding-top:calc(90px + var(--aph,0px))}}
+@media(min-width:768px) and (max-width:1100px){.ap-g{flex-wrap:wrap}}
+#ruler{position:fixed;left:0;right:0;height:56px;z-index:55;pointer-events:none;background:rgba(255,224,0,.22);border-top:2px solid #000;border-bottom:2px solid #000}
+html.fs130{font-size:130%}html.fs160{font-size:160%}
+html.fs130 h1,html.fs160 h1{font-size:clamp(1.5rem,5.5vw,2.6rem)}
+html.fs130 h2,html.fs160 h2{font-size:clamp(1.3rem,4.5vw,2.1rem)}
+html.fs130 h3,html.fs160 h3{font-size:1.2rem}
+html.fs130 body,html.fs160 body{overflow-wrap:break-word}
+@media(min-width:768px){html.fs160 #sGrid,html.fs160 #aGrid,html.fs160 #gGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){html.fs130 #demos .grid,html.fs160 #demos .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+html.dys,html.dys *{font-family:Verdana,Arial,Helvetica,sans-serif!important;letter-spacing:.05em;word-spacing:.12em}
+html.dys body{line-height:1.9}
+html.noimg *,html.noimg *::before,html.noimg *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.noimg img,html.noimg .hv-branch{display:none!important}
+html.noimg .photo{background-image:none!important;min-height:0!important;height:0;margin:0!important}
+html.c-bw *:not(#ruler),html.c-wb *:not(#ruler),html.c-yb *:not(#ruler){box-shadow:none!important;text-shadow:none!important}
+html.c-bw *:not(#ruler):not(.photo),html.c-wb *:not(#ruler):not(.photo),html.c-yb *:not(#ruler):not(.photo){background-image:none!important}
+html.c-bw *:not(#ruler){background-color:#fff!important;color:#000!important;border-color:#000!important}
+html.c-wb *:not(#ruler){background-color:#000!important;color:#fff!important;border-color:#fff!important}
+html.c-yb *:not(#ruler){background-color:#0A1F5C!important;color:#FFE600!important;border-color:#FFE600!important}
+html.c-bw svg *:not(#ruler){stroke:#000!important}html.c-wb svg *:not(#ruler){stroke:#fff!important}html.c-yb svg *:not(#ruler){stroke:#FFE600!important}
+html.c-bw .btn.tg svg path,html.c-bw .btn.tg svg{fill:#000!important}html.c-wb .btn.tg svg path{fill:#fff!important}html.c-yb .btn.tg svg path{fill:#FFE600!important}
+html.c-bw [aria-pressed=true]:not(#ruler),html.c-bw .a11y-btn[aria-expanded=true]:not(#ruler){background-color:#000!important;color:#fff!important}
+html.c-wb [aria-pressed=true]:not(#ruler),html.c-wb .a11y-btn[aria-expanded=true]:not(#ruler){background-color:#fff!important;color:#000!important}
+html.c-yb [aria-pressed=true]:not(#ruler),html.c-yb .a11y-btn[aria-expanded=true]:not(#ruler){background-color:#FFE600!important;color:#0A1F5C!important}
+html.c-bw a,html.c-wb a,html.c-yb a{text-decoration:underline!important}
+html.c-bw :focus-visible{outline:4px solid #000!important}html.c-wb :focus-visible{outline:4px solid #fff!important}html.c-yb :focus-visible{outline:4px solid #FFE600!important}
+html.c-bw #ruler{background-color:rgba(255,224,0,.35)!important;border-color:#000!important}
+html.c-wb #ruler,html.c-yb #ruler{background-color:rgba(255,255,255,.22)!important}
+.hv-hug{position:relative;z-index:2;width:min(320px,100%);text-align:center}
+.hv-hug svg{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 24px rgba(140,122,91,.28))}
+.hv-hug .cap{margin-top:12px;font:500 .82rem Inter,system-ui,sans-serif;color:#5E5B55;line-height:1.35}
+.hv-hug .cap strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:#2C2C2C;margin-bottom:3px}
+html.noimg .hv-hug svg{display:none!important}
+</style>
+</head>
+<body>
+<a class="skip" href="#top" data-t="aSkip">Перейти к содержимому</a>
+<header><div class="w">
+<a class="brand" href="#top"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#8C7A5B" stroke-width="1.6" aria-hidden="true"><path d="M3 12V3h9M28 3h9v9M37 28v9h-9M12 37H3v-9"/><path d="M20 31V18M20 23c-7 0-9-5-9-9 6 0 9 3 9 9zM20 19c0-6 3-10 9-10 0 6-3 10-9 10z"/></svg>MemoryQR</a>
+<nav><a href="#services" data-t="nServ">Услуги</a><a href="#demos" data-t="nDemo">Примеры</a><a href="#faq" data-t="nFaq">Вопросы</a><a href="#articles" data-t="nArt">Статьи</a><a href="#guide" data-t="nGuide">Инструкция</a><a href="#contacts" data-t="nCont">Контакты</a><button type="button" class="a11y-btn a11y-nav" data-open-a11y aria-haspopup="dialog" aria-expanded="false" aria-controls="a11yPanel"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="7.3" r="1.3" fill="currentColor"/><path d="M7 10.3l5 1 5-1M12 11.3V15m0 0-2.6 4M12 15l2.6 4"/></svg><span data-t="aBtn">Доступность</span></button></nav>
+<div class="hright"><button type="button" class="a11y-btn" id="a11yOpen" data-open-a11y aria-haspopup="dialog" aria-expanded="false" aria-controls="a11yPanel"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="7.3" r="1.3" fill="currentColor"/><path d="M7 10.3l5 1 5-1M12 11.3V15m0 0-2.6 4M12 15l2.6 4"/></svg><span data-t="aBtn">Доступность</span></button><div class="lang" role="group" data-aria="aLangGrp"></div></div>
+</div></header>
+<main id="top" tabindex="-1">
+
+<section class="w grid hero">
+<div>
+<h1 data-t="h1">MemoryQR — Живая история любви, семьи и светлой памяти по QR-коду</h1>
+<p data-t="sub">Фото, видео, голос и семейное древо — на одной странице по QR-коду. Открывается в одно касание камеры.</p>
+<a class="btn" href="#demos" data-t="bDemo">Посмотреть примеры</a><a class="btn ghost" href="#contacts" data-t="bReq">Оставить заявку</a>
+</div>
+<div class="hero-visual">
+<svg aria-hidden="true" focusable="false" class="hv-branch tl" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 112C28 84 52 62 96 40M30 86c14 2 24 10 30 22M52 64c16 0 28 8 36 20M24 104c8-18 20-30 40-38"/></svg>
+<svg aria-hidden="true" focusable="false" class="hv-branch br" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 112C28 84 52 62 96 40M30 86c14 2 24 10 30 22M52 64c16 0 28 8 36 20M24 104c8-18 20-30 40-38"/></svg>
+<div class="hv-hug">
+<svg viewBox="0 0 320 330" role="img" data-aria="hugAlt" aria-label="Иллюстрация: человек обнимает QR-код MemoryQR. Наведите камеру телефона">
+<path d="M36 128Q36 92 82 90H238Q284 92 284 128V330H36Z" fill="#A89677"/>
+<rect x="146" y="68" width="28" height="28" rx="10" fill="#E8CFAE"/>
+<g transform="rotate(-7 160 50)"><circle cx="160" cy="50" r="29" fill="#EBD3B3"/>
+<path d="M131 47c1-24 19-33 37-29 14 3 23 14 22 30-6-12-17-17-30-16-12 1-21 6-29 15z" fill="#5A4632"/>
+<path d="M146 56q5 5 10 0M166 56q5 5 10 0M153 68q7 6 14 0" fill="none" stroke="#5A4632" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="141" cy="65" r="5" fill="#F0B8A0" opacity=".6"/><circle cx="179" cy="65" r="5" fill="#F0B8A0" opacity=".6"/></g>
+<rect x="60" y="90" width="200" height="200" rx="18" fill="#FFFDF8" stroke="#8C7A5B" stroke-width="2"/>
+<image href="site-qr.png" x="84" y="114" width="152" height="152"/>
+<path d="M50 124C20 170 26 242 62 266" fill="none" stroke="#8F7C5A" stroke-width="24" stroke-linecap="round"/>
+<path d="M270 124C300 170 294 242 258 266" fill="none" stroke="#8F7C5A" stroke-width="24" stroke-linecap="round"/>
+<circle cx="66" cy="268" r="12" fill="#EBD3B3"/><circle cx="254" cy="268" r="12" fill="#EBD3B3"/>
+<path d="M262 52c-6-9-18-1-10 9l10 9 10-9c8-10-4-18-10-9z" fill="#C0705A" opacity=".85"/>
+</svg>
+<div class="cap"><strong data-t="qrTitle">Наведите камеру</strong><span data-t="qrHint">чтобы оживить историю</span></div>
+</div>
+</div>
+</section>
+
+<section class="w" id="services"><h2 data-t="hServ">Услуги и возможности</h2><p class="intro" data-t="intro">Каждый проект — индивидуально под ваши пожелания и бюджет. Стоимость рассчитаем после заявки.</p><div class="grid" id="sGrid"></div><p class="b2b" data-t="b2b">Открыты к сотрудничеству с ритуальными агентствами, граверными мастерскими, свадебными организаторами и приютами.</p></section>
+
+<section class="w" id="demos"><h2 data-t="hDemo">Примеры работ</h2><div class="grid">
+<article class="card"><div class="photo" aria-hidden="true" style="background-image:url('demo1-couple.jpg');background-position:center top"></div><h3 data-t="d1">Светлая память · Классика</h3><p data-t="d1t">Биография, фотоархив и голос для мемориальной таблички.</p><a class="btn" href="demo1.html" target="_blank" rel="noopener" data-t="open">Открыть пример</a></article>
+<article class="card"><div class="photo" aria-hidden="true" style="background-image:url('demo2-portrait.jpg');background-position:center top"></div><h3 data-t="d2">Светлая память · История жизни</h3><p data-t="d2t">Карта памятных мест, видео и книга воспоминаний.</p><a class="btn" href="demo2.html" target="_blank" rel="noopener" data-t="open">Открыть пример</a></article>
+<article class="card"><div class="photo" aria-hidden="true" style="background-image:url('demo3-main.jpg');background-position:center"></div><h3 data-t="d3">Свадьба и история любви</h3><p data-t="d3t">Капсула отношений, мелодия танца и карта встреч.</p><a class="btn" href="demo3.html" target="_blank" rel="noopener" data-t="open">Открыть пример</a></article>
+<article class="card"><div class="photo" aria-hidden="true" style="background-image:url('demo4-main.jpg');background-position:center"></div><h3 data-t="d4">Питомец и QR-жетон</h3><p data-t="d4t">История пушистого друга и кнопка «Найди меня».</p><a class="btn" href="demo4.html" target="_blank" rel="noopener" data-t="open">Открыть пример</a></article>
+<article class="card"><div class="photo" aria-hidden="true" style="background-image:url('demo5-main.jpg');background-position:center"></div><h3 data-t="d5">Семейное древо и род</h3><p data-t="d5t">Старинный дом, корни поколений и общий семейный кадр.</p><a class="btn" href="demo5.html" target="_blank" rel="noopener" data-t="open">Открыть пример</a></article>
+<article class="card"><div class="photo" aria-hidden="true" style="background-image:url('demo6-main.jpg');background-position:center"></div><h3 data-t="d6">Капсула детства до 18 лет</h3><p data-t="d6t">Архив взросления и письма в будущее для ребёнка.</p><a class="btn" href="demo6.html" target="_blank" rel="noopener" data-t="open">Открыть пример</a></article>
+<article class="card"><div class="photo" aria-hidden="true" style="background-image:url('demo7-main.jpg');background-position:center"></div><h3 data-t="d7">Трэвел-дневник и переезд</h3><p data-t="d7t">Маршрут городов, заметки об эмиграции и путешествиях.</p><a class="btn" href="demo7.html" target="_blank" rel="noopener" data-t="open">Открыть пример</a></article>
+<article class="card"><div class="photo" aria-hidden="true" style="background-image:url('demo8-main.jpg');background-position:center"></div><h3 data-t="d8">День рождения и юбилей</h3><p data-t="d8t">Книга тёплых слов и поздравлений от близких.</p><a class="btn" href="demo8.html" target="_blank" rel="noopener" data-t="open">Открыть пример</a></article>
+</div></section>
+
+<section class="w" id="faq"><h2 data-t="hFaq">Частые вопросы</h2><div class="faq" id="faqList"></div></section>
+
+<section class="w" id="articles"><h2 data-t="hArt">Статьи и мировой опыт</h2><div class="grid" id="aGrid"></div></section>
+
+<section class="w" id="guide"><h2 data-t="hGuide">Как открыть страницу</h2><div class="grid steps" id="gGrid"></div></section>
+
+<section class="w" id="contacts"><div class="grid box">
+<div>
+  <h2 data-t="hCont">Свяжитесь с нами</h2>
+  <p data-t="cont">Работаем онлайн по всему миру (RU, EN, BY, PL, DE). Напишите на почту или заполните форму — ответим в течение дня.</p>
+  <div class="mailrow"><a class="mail" href="mailto:me.memoryqr@gmail.com" style="margin:0">me.memoryqr@gmail.com</a></div>
+  <div class="actions">
+    <a class="btn" href="mailto:me.memoryqr@gmail.com?subject=%D0%97%D0%B0%D0%BA%D0%B0%D0%B7%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B%20MemoryQR" data-t="mailBtn">Написать письмо</a>
+    <button type="button" class="btn ghost" id="copy" data-t="copy" data-aria="copyAria">Скопировать Email</button>
+    <a class="btn tg" href="https://t.me/MemoryQRbot" target="_blank" rel="noopener noreferrer" data-aria="tgAria"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.5 3.4 2.9 10.6c-1 .4-.9 1.2-.2 1.4l4.8 1.5 1.8 5.5c.2.6.9.8 1.3.4l2.6-2.4 4.9 3.6c.6.4 1.4.1 1.5-.6l3.1-15c.2-.9-.5-1.5-1.2-1.2zM8.1 13.1l9.6-6-7.3 7.2-.3 3.1z"/></svg><span data-t="tgBtn">Написать в Telegram-бот</span></a>
+  </div>
+  <div style="margin-top: 24px; display: inline-flex; align-items: center; gap: 16px; background: #FFFFFF; padding: 14px 18px; border-radius: 16px; border: 1.5px solid #8C7A5B; box-shadow: 0 8px 24px rgba(140, 122, 91, 0.1); max-width: 340px; text-align: left;">
+    <img src="site-qr.png" data-alt="qrAlt" alt="QR-код MemoryQR" style="width: 82px; height: 82px; border-radius: 8px; display: block; flex-shrink: 0;">
+    <div>
+      <strong style="display: block; font-family: 'Cormorant Garamond', serif; font-size:1.188rem; color: #2C2C2C; margin-bottom: 2px;" data-t="qrTitle">Наведите камеру</strong>
+      <span style="font-size:0.8125rem; color: #5E5B55; line-height: 1.4; display: block;" data-t="qrHint">чтобы открыть или сохранить сайт</span>
+    </div>
+  </div>
+</div>
+<form class="card" id="form">
+<label for="fName"><span data-t="fName">Ваше имя</span><input id="fName" name="name" autocomplete="name" required aria-required="true"></label>
+<label for="fLang"><span data-t="fLang">Предпочитаемый язык общения</span><select id="fLang" name="language"><option>Русский</option><option>English</option><option>Беларуская</option><option>Polski</option><option>Deutsch</option></select></label>
+<label for="fContact"><span data-t="fContact">Ваш контакт для ответа (Email, Telegram или WhatsApp)</span><input id="fContact" name="contact" required aria-required="true"></label>
+<label for="fMsg"><span data-t="fMsg">Опишите ваши пожелания (фото, видео, AI-оживление, история и т.д.)</span><textarea id="fMsg" name="message" rows="4"></textarea></label>
+<label class="check" for="fAgree"><input type="checkbox" id="fAgree" required aria-required="true"><span data-t="agree">Я согласен(на) на обработку персональных данных и связь в текстовом формате</span></label>
+<button class="btn" data-t="send">Отправить заявку</button><p id="status" role="status" aria-live="polite"></p>
+</form>
+</div></section>
+</main>
+<footer style="margin-top: 70px; padding: 32px 0; border-top: 1px solid #E5E0D8; background-color: #F2EFE9; border-bottom: none; border-left: none; border-right: none;">
+  <div class="w" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px;">
+    <span style="font-size: 0.875rem; color: #5E5B55;">© 2026 MemoryQR · me.memoryqr@gmail.com · <a href="https://t.me/MemoryQRbot" target="_blank" rel="noopener noreferrer" data-aria="tgAria" style="font-weight:500">@MemoryQRbot</a></span>
+    <span style="display:inline-flex; align-items:center; gap:6px; font-size:0.875rem; color: #5E5B55;">
+      <span data-t="by">Сайт сделан:</span>
+      <a href="https://lololandingpage.netlify.app/" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; text-decoration:none; color:#2C2C2C; font-weight:500;">
+        <img src="https://genealogy-belarus.github.io/lolo-logo.png" alt="LoloLandingPage" style="height:24px; width:24px; border-radius:6px; object-fit:cover;">
+        <span>LoloLandingPage</span>
+      </a>
+    </span>
+    <span class="a11y-badge" style="width:100%;justify-content:center"><svg viewBox="0 0 24 24" fill="none" stroke="#8C7A5B" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="7.3" r="1.3" fill="#8C7A5B"/><path d="M7 10.3l5 1 5-1M12 11.3V15m0 0-2.6 4M12 15l2.6 4"/></svg><span data-t="aBadge">Доступно для людей с инвалидностью (WCAG 2.1 AA)</span></span>
+  </div>
+</footer>
+<div id="a11yPanel" role="dialog" aria-modal="false" aria-labelledby="aTitle" hidden>
+<div class="ap-head"><h2 id="aTitle" data-t="aTitle">Меню доступности</h2><button type="button" class="ap-close" id="a11yClose" data-aria="aClose"><span aria-hidden="true">✕</span></button></div>
+<div class="ap-body">
+<div class="ap-g" role="group" aria-labelledby="aFsL"><span class="ap-l" id="aFsL" data-t="aFs"></span><button type="button" class="ab" data-fs="100" data-t="aF1"></button><button type="button" class="ab" data-fs="130" data-t="aF2"></button><button type="button" class="ab" data-fs="160" data-t="aF3"></button></div>
+<div class="ap-g" role="group" aria-labelledby="aCL"><span class="ap-l" id="aCL" data-t="aCon"></span><button type="button" class="ab" data-c="" data-t="aC0"></button><button type="button" class="ab" data-c="c-bw" data-t="aC1"></button><button type="button" class="ab" data-c="c-wb" data-t="aC2"></button><button type="button" class="ab" data-c="c-yb" data-t="aC3"></button></div>
+<div class="ap-g"><button type="button" class="ab" id="aDys" aria-pressed="false" data-t="aDys"></button><button type="button" class="ab" id="aNo" aria-pressed="false" data-t="aNo"></button><button type="button" class="ab" id="aRul" aria-pressed="false" data-t="aRul"></button></div>
+<div class="ap-g" role="group" aria-labelledby="aVL"><span class="ap-l" id="aVL" data-t="aVoice"></span><button type="button" class="ab" id="aRead" data-t="aRead"></button><button type="button" class="ab" id="aStop" data-t="aStop"></button></div>
+<div class="ap-g"><button type="button" class="ab" id="aReset" data-t="aReset"></button></div>
+<p id="aMsg" role="status" aria-live="polite"></p>
+</div></div>
+<div id="ruler" hidden aria-hidden="true"></div>
+<dialog id="modal"><h3></h3><div></div><button class="btn" data-t="close">Закрыть</button></dialog>
+<script>
+// Вставьте ключ с web3forms.com, полученный на me.memoryqr@gmail.com
+const WEB3KEY='1ed45d46-a6bc-4d52-9a87-a00982a74d2c';
+// Порядок языков: RU (по умолчанию), EN, BY, PL, DE
+const L=['ru','en','by','pl','de'];
+// порядок в каждой строке: RU, EN, BY, PL, DE
+const D={
+nServ:['Услуги','Services','Паслугі','Usługi','Leistungen'],
+nDemo:['Примеры','Examples','Прыклады','Przykłady','Beispiele'],
+nFaq:['Вопросы','FAQ','Пытанні','Pytania','FAQ'],
+nArt:['Статьи','Articles','Артыкулы','Artykuły','Artikel'],
+nGuide:['Инструкция','How to open','Інструкцыя','Instrukcja','Anleitung'],
+nCont:['Контакты','Contact','Кантакты','Kontakt','Kontakt'],
+h1:['MemoryQR — Живая история любви, семьи и светлой памяти по QR-коду','MemoryQR — A living story of love, family and bright memory via QR code','MemoryQR — Жывая гісторыя любові, сям’і і светлай памяці па QR-коду','MemoryQR — Żywa historia miłości, rodziny i jasnej pamięci przez kod QR','MemoryQR — Lebendige Geschichte von Liebe, Familie und hellem Gedenken per QR-Code'],
+sub:['Фото, видео, голос и семейное древо — на одной странице по QR-коду. Открывается в одно касание камеры.','Photos, videos, voice and family tree — on one page via QR code. Opens with one touch of the camera.','Фота, відэа, голас і сямейнае дрэва — на адной старонцы па QR-коду. Адкрываецца ў адзін дотык камеры.','Zdjęcia, filmy, głos i drzewo rodzinne — na jednej stronie z kodem QR. Otwiera się jednym dotknięciem kamery.','Fotos, Videos, Stimme und Familienstammbaum — auf einer Seite per QR-Code. Öffnet sich mit einem Kameratipp.'],
+bDemo:['Посмотреть примеры','View examples','Паглядзець прыклады','Zobacz przykłady','Beispiele ansehen'],
+bReq:['Оставить заявку','Send a request','Пакінуць заяўку','Wyślij zapytanie','Anfrage senden'],
+hServ:['Услуги и возможности','Services and options','Паслугі і магчымасці','Usługi i możliwości','Leistungen und Möglichkeiten'],
+intro:['Каждый проект — индивидуально под ваши пожелания и бюджет. Стоимость рассчитаем после заявки.','Every project is individual to your wishes and budget. Price after request.','Кожны праект — індывідуальна пад вашы пажаданні і бюджэт. Кошт пасля заяўкі.','Każdy projekt — indywidualnie pod Twoje życzenia i budżet. Cena po zapytaniu.','Jedes Projekt — individuell nach Ihren Wünschen und Budget. Preis nach Anfrage.'],
+s1:['Экспресс-страница','Express page','Экспрэс-старонка','Strona ekspresowa','Express-Seite'],
+s1t:['Лаконичная страница только с фото или слайд-шоу + векторный QR-код (SVG/PDF).','Photos or music slideshow only + vector QR code (SVG/PDF).','Старонка толькі з фота ці слайд-шоу + вектарны QR-код (SVG/PDF).','Strona tylko ze zdjęciami lub pokazem slajdów + wektorowy kod QR (SVG/PDF).','Nur Fotoalbum oder Diashow + Vektor-QR-Code (SVG/PDF).'],
+s2:['Классическая страница памяти','Classic memorial page','Класічная старонка памяці','Klasyczna strona pamięci','Klassische Gedenkseite'],
+s2t:['Дизайн, биография, галерея, аудио, схема семьи и маршрут на карте.','Design, biography, gallery, audio, family diagram, map route.','Дызайн, біяграфія, галерэя, аўдыя, схема сям’і і маршрут на карце.','Projekt, biografia, galeria, audio, schemat rodziny i trasa na mapie.','Design, Biografie, Galerie, Audio, Familienschema und Kartenroute.'],
+s3:['Свадьба и история любви','Wedding and love story','Вяселле і гісторыя кахання','Ślub i historia miłości','Hochzeit und Liebesgeschichte'],
+s3t:['Капсула отношений: история знакомства, фото, мелодия и карта встреч. Или приглашение на свадьбу по QR-коду.','Relationship capsule: how you met, photos, melody and map. Or a QR wedding invitation.','Капсула адносін: гісторыя знаёмства, фота, мелодыя і карта сустрэч. Або запрашэнне на вяселле па QR-коду.','Kapsuła związku: historia poznania, zdjęcia, melodia i mapa. Lub zaproszenie ślubne z kodem QR.','Beziehungskapsel: Kennenlernen, Fotos, Melodie und Karte. Oder eine QR-Hochzeitseinladung.'],
+s4:['Питомец и QR-жетон','Pet and QR tag','Гадаванец і QR-жэтон','Pupil i QR-identyfikator','Haustier und QR-Anhänger'],
+s4t:['Страница питомца с кнопкой «Найди меня». QR-жетон на ошейник или адресник.','Pet page with a “Find me” button. QR tag for collar or address tag.','Старонка гадаванца з кнопкай «Знайдзі мяне». QR-жэтон на ашыйнік.','Strona pupila z przyciskiem „Znajdź mnie”. Kod QR na obrożę.','Haustierseite mit „Finde mich“-Button. QR-Anhänger fürs Halsband.'],
+s5:['Капсула времени и подарок','Time capsule and gift','Капсула часу і падарунак','Kapsuła czasu i prezent','Zeitkapsel und Geschenk'],
+s5t:['Капсула детства до 18 лет, семейное древо, трэвел-дневник, книга поздравлений — всё по QR-коду.','Childhood capsule until 18, family tree, travel diary, birthday book — all via QR code.','Капсула дзяцінства да 18, сямейнае дрэва, трэвел-дзённік, кніга віншаванняў — усё па QR-коду.','Kapsuła dzieciństwa do 18 lat, drzewo rodzinne, dziennik podróży, księga życzeń — wszystko przez kod QR.','Kindheitskapsel bis 18, Stammbaum, Reisetagebuch, Glückwunschbuch — alles per QR-Code.'],
+s6:['AI-оживление и реставрация фото','AI animation and photo restoration','AI-ажыўленне і рэстаўрацыя фота','Animacja AI i renowacja zdjęć','KI-Animation und Fotorestaurierung'],
+s6t:['Анимация старых фото (улыбка, взгляд), реставрация, удаление трещин и раскраска.','Animation of old photos (smile, glance), restoration, crack removal, colouring.','Анімацыя старых фота (усмешка, позірк), рэстаўрацыя, выдаленне трэшчын і расфарбоўка.','Animacja starych zdjęć (uśmiech, spojrzenie), renowacja, usuwanie pęknięć i koloryzacja.','Animation alter Fotos (Lächeln, Blick), Restaurierung, Risse entfernen, Kolorieren.'],
+b2b:['Открыты к сотрудничеству с ритуальными агентствами, граверными мастерскими, свадебными организаторами и приютами.','Open to cooperation with funeral agencies, engraving workshops, wedding planners and shelters.','Адкрытыя да супрацоўніцтва з рытуальнымі агенцтвамі, гравёрнымі майстэрнямі, вясельнымі арганізатарамі і прытулкамі.','Zapraszamy do współpracy domy pogrzebowe, pracownie grawerskie, organizatorów ślubów i schroniska.','Offen für Zusammenarbeit mit Bestattern, Gravurwerkstätten, Hochzeitsplanern und Tierheimen.'],
+hDemo:['Примеры работ','Sample works','Прыклады работ','Przykładowe realizacje','Musterseiten'],
+d1:['Светлая память · Классика','Bright memory · Classics','Светлая памяць · Класіка','Jasna pamięć · Klasyka','Helles Gedenken · Klassik'],
+d1t:['Биография, фотоархив и голос для мемориальной таблички.','Biography, photo archive and voice for a memorial plaque.','Біяграфія, фотаархіў і голас для мемарыяльнай таблічкі.','Biografia, archiwum zdjęć i głos na tablicę pamiątkową.','Biografie, Fotoarchiv und Stimme für eine Gedenktafel.'],
+d2:['Светлая память · История жизни','Bright memory · Life story','Светлая памяць · Гісторыя жыцця','Jasna pamięć · Historia życia','Helles Gedenken · Lebensgeschichte'],
+d2t:['Карта памятных мест, видео и книга воспоминаний.','Map of memorable places, video and a book of memories.','Карта памятных месцаў, відэа і кніга ўспамінаў.','Mapa miejsc pamięci, film i księga wspomnień.','Karte der Erinnerungsorte, Video und Erinnerungsbuch.'],
+d3:['Свадьба и история любви','Wedding and love story','Вяселле і гісторыя кахання','Ślub i historia miłości','Hochzeit und Liebesgeschichte'],
+d3t:['Капсула отношений, мелодия танца и карта встреч.','Relationship capsule, the dance melody and a map of meetings.','Капсула адносін, мелодыя танца і карта сустрэч.','Kapsuła związku, melodia tańca i mapa spotkań.','Beziehungskapsel, Tanzmelodie und Karte der Treffen.'],
+d4:['Питомец и QR-жетон','Pet and QR tag','Гадаванец і QR-жэтон','Pupil i QR-identyfikator','Haustier und QR-Anhänger'],
+d4t:['История пушистого друга и кнопка «Найди меня».','The story of a furry friend and a “Find me” button.','Гісторыя пухнатага сябра і кнопка «Знайдзі мяне».','Historia puchatego przyjaciela i przycisk „Znajdź mnie”.','Die Geschichte eines pelzigen Freundes und ein „Finde mich“-Button.'],
+d5:['Семейное древо и род','Family tree and lineage','Сямейнае дрэва і род','Drzewo rodzinne i ród','Stammbaum und Geschlecht'],
+d5t:['Старинный дом, корни поколений и общий семейный кадр.','An old house, roots of generations and a shared family photo.','Старажытны дом, карані пакаленняў і агульны сямейны кадр.','Stary dom, korzenie pokoleń i wspólne zdjęcie rodzinne.','Ein altes Haus, Wurzeln der Generationen und ein gemeinsames Familienfoto.'],
+d6:['Капсула детства до 18 лет','Childhood capsule until 18','Капсула дзяцінства да 18 гадоў','Kapsuła dzieciństwa do 18 lat','Kindheitskapsel bis 18 Jahre'],
+d6t:['Архив взросления и письма в будущее для ребёнка.','Archive of growing up and letters to the future for a child.','Архіў дарослення і лісты ў будучыню для дзіцяці.','Archiwum dorastania i listy w przyszłość dla dziecka.','Archiv des Aufwachsens und Briefe in die Zukunft für ein Kind.'],
+d7:['Трэвел-дневник и переезд','Travel diary and relocation','Трэвел-дзённік і пераезд','Dziennik podróży i przeprowadzka','Reisetagebuch und Umzug'],
+d7t:['Маршрут городов, заметки об эмиграции и путешествиях.','Route of cities, notes about emigration and travels.','Маршрут гарадоў, нататкі пра эміграцыю і падарожжы.','Trasa miast, notatki o emigracji i podróżach.','Städteroute, Notizen über Auswanderung und Reisen.'],
+d8:['День рождения и юбилей','Birthday and anniversary','Дзень нараджэння і юбілей','Urodziny i jubileusz','Geburtstag und Jubiläum'],
+d8t:['Книга тёплых слов и поздравлений от близких.','A book of warm words and congratulations from loved ones.','Кніга цёплых слоў і віншаванняў ад блізкіх.','Księga ciepłych słów i życzeń od bliskich.','Ein Buch warmer Worte und Glückwünsche von Lieben.'],
+open:['Открыть пример','Open example','Адкрыць прыклад','Otwórz przykład','Beispiel öffnen'],
+hArt:['Статьи и мировой опыт','Articles and world experience','Артыкулы і сусветны вопыт','Artykuły i doświadczenia ze świata','Artikel und Erfahrungen weltweit'],
+read:['Читать','Read','Чытаць','Czytaj','Lesen'],
+close:['Закрыть','Close','Закрыць','Zamknij','Schließen'],
+a1:['От колумбариев Южной Кореи до кладбищ Европы и США: как QR-мемориалы меняют культуру памяти','From South Korean columbaria to cemeteries in Europe and the US: how QR memorials change remembrance','Ад калумбарыяў Паўднёвай Карэі да могілак Еўропы і ЗША: як QR-мемарыялы мяняюць культуру памяці','Od kolumbariów Korei Południowej po cmentarze Europy i USA: jak memoriały QR zmieniają kulturę pamięci','Von Kolumbarien in Südkorea bis zu Friedhöfen in Europa und den USA: wie QR-Gedenkseiten das Erinnern verändern'],
+a1t:['На камне помещаются имя и две даты. Но за чертой между ними — целая жизнь: голос, смех, любимая песня.\nВ Южной Корее и Японии кремация стала нормой: кремируют более 90% умерших. Урны часто хранят в колумбариях (в Корее — бонгандан, в Японии — нокоцудо), где на нише почти нет места для слов. Маленький QR-код открывает то, что туда не помещается.\nМногие кладбища США и Европы строго ограничивают размер, форму и оформление памятников. Неброский код добавляет историю, не меняя облика могилы, но перед установкой стоит проверить правила кладбища.\nИ память перестаёт зависеть от расстояния: внук на другом континенте откроет ту же страницу и услышит родной голос.','A headstone holds a name and two dates. Yet behind the dash between them is a whole life: a voice, a laugh, a favourite song.\nIn South Korea and Japan cremation is the norm: over 90% of the dead are cremated. Urns often rest in columbaria (bongandang in Korea, nokotsudo in Japan), where a niche leaves almost no room for words. A small QR code opens what cannot fit there.\nMany cemeteries in the US and Europe strictly limit the size, shape and decoration of monuments. A discreet code adds a story without changing the look of the grave, but check the cemetery rules before installing it.\nAnd remembrance stops depending on distance: a grandson on another continent can open the same page and hear a familiar voice.','На камені змяшчаюцца імя і дзве даты. Але за рыскай паміж імі — цэлае жыццё: голас, смех, любімая песня.\nУ Паўднёвай Карэі і Японіі крэмацыя стала нормай: крэмуюць больш за 90% памерлых. Урны часта захоўваюць у калумбарыях (у Карэі — бонгандан, у Японіі — накацудо), дзе на нішы амаль няма месца для слоў. Маленькі QR-код адкрывае тое, што туды не змяшчаецца.\nМногія могілкі ЗША і Еўропы строга абмяжоўваюць памер, форму і аздабленне помнікаў. Сціплы код дадае гісторыю, не мяняючы выгляду магілы, але перад устаноўкай варта праверыць правілы.\nІ памяць перастае залежаць ад адлегласці: унук на іншым кантыненце адкрые тую ж старонку і пачуе родны голас.','Na nagrobku mieszczą się imię i dwie daty. A za kreską między nimi jest całe życie: głos, śmiech, ulubiona piosenka.\nW Korei Południowej i Japonii kremacja to norma: kremuje się ponad 90% zmarłych. Urny często spoczywają w kolumbariach (w Korei bongandang, w Japonii nokotsudo), gdzie na niszy prawie nie ma miejsca na słowa. Mały kod QR otwiera to, co się tam nie mieści.\nWiele cmentarzy w USA i Europie ściśle ogranicza rozmiar, kształt i wystrój pomników. Dyskretny kod dodaje historię bez zmiany wyglądu grobu, lecz przed montażem warto sprawdzić regulamin.\nPamięć przestaje zależeć od odległości: wnuk na innym kontynencie otworzy tę samą stronę i usłyszy znajomy głos.','Auf einem Grabstein stehen ein Name und zwei Daten. Doch hinter dem Strich dazwischen liegt ein ganzes Leben: eine Stimme, ein Lachen, ein Lieblingslied.\nIn Südkorea und Japan ist die Feuerbestattung die Regel: über 90% der Verstorbenen werden kremiert. Urnen ruhen oft in Kolumbarien (in Korea bongandang, in Japan nokotsudo), wo an der Nische kaum Platz für Worte ist. Ein kleiner QR-Code öffnet, was dort nicht hineinpasst.\nViele Friedhöfe in den USA und Europa begrenzen Größe, Form und Schmuck der Grabmale streng. Ein dezenter Code ergänzt die Geschichte, ohne das Grab zu verändern; prüfen Sie vorher die Friedhofsordnung.\nErinnern hängt nicht mehr von der Entfernung ab: Ein Enkel auf einem anderen Kontinent öffnet dieselbe Seite und hört die vertraute Stimme.'],
+a2:['Поиск питомцев по QR-коду: как жетон спасает пушистых друзей','Pet search via QR code: how a tag saves furry friends','Пошук гадаванцаў па QR-коду: як жэтон ратуе пухнатых сяброў','Poszukiwanie pupili przez kod QR: jak identyfikator ratuje puchatych przyjaciół','Haustiersuche per QR-Code: wie ein Anhänger pelzige Freunde rettet'],
+a2t:['Каждый год теряются тысячи кошек и собак. Обычный адресник с номером телефона помогает, но номер может измениться, а бумажная бирка — намокнуть и стереться.\nQR-жетон на ошейнике решает эту задачу: человек, нашедший питомца, наводит камеру телефона и сразу открывает страницу с фото, кличкой, историей и кнопкой «Найди меня». Кнопка открывает звонок или сообщение владельцу — без установки приложений и без раскрытия лишних данных.\nНа странице можно указать ветеринарные особенности, аллергии, любимый корм и спокойно попросить: «Пожалуйста, не пугайте, подойдите медленно». Это помогает найти общий язык даже с пугливым животным.\nТакой жетон полезен не только для потеряшек: он превращается в личную страницу питомца — с фото из щенячества, любимыми игрушками и семейными кадрами.','Every year thousands of cats and dogs get lost. A regular tag with a phone number helps, but the number can change, and a paper tag can get wet and fade.\nA QR tag on the collar solves this: the person who finds the pet points the phone camera and immediately opens a page with a photo, name, story and a “Find me” button. The button opens a call or message to the owner — without installing apps and without revealing extra data.\nThe page can list veterinary notes, allergies, favourite food and politely ask: “Please do not scare, approach slowly”. This helps even with a shy animal.\nSuch a tag is useful not only for lost pets: it becomes a personal pet page — with puppy photos, favourite toys and family shots.','Штогод губляюцца тысячы катоў і сабак. Звычайны адраснік з нумарам тэлефона дапамагае, але нумар можа змяніцца, а папяровая бірка — намакнуць і сцерціся.\nQR-жэтон на ашыйніку вырашае гэтую задачу: чалавек, які знайшоў гадаванца, наводзіць камеру тэлефона і адразу адкрывае старонку з фота, клічкай, гісторыяй і кнопкай «Знайдзі мяне». Кнопка адкрывае званок або паведамленне ўладальніку — без усталёўкі праграм і без раскрыцця лішніх даных.\nНа старонцы можна пазначыць ветэрынарныя асаблівасці, алергіі, любімы корм і спакойна папрасіць: «Калі ласка, не палохайце, падыдзіце павольна». Гэта дапамагае знайсці агульную мову нават з палахлівай жывёлай.\nТакі жэтон карысны не толькі для згубленых: ён ператвараецца ў асабістую старонку гадаванца — з фота з цуцянячага ўзросту, любімымі цацкамі і сямейнымі кадрамі.','Co roku giną tysiące kotów i psów. Zwykły identyfikator z numerem telefonu pomaga, ale numer może się zmienić, a papierowa zawieszka — zamoknąć i zetrzeć się.\nKod QR na obroży rozwiązuje ten problem: osoba, która znajdzie pupila, kieruje kamerę telefonu i od razu otwiera stronę ze zdjęciem, imieniem, historią i przyciskiem „Znajdź mnie”. Przycisk otwiera połączenie lub wiadomość do właściciela — bez instalowania aplikacji i bez ujawniania zbędnych danych.\nNa stronie można podać uwagi weterynaryjne, alergie, ulubione jedzenie i spokojnie poprosić: „Proszę nie straszyć, podejdź powoli”. To pomaga nawet w przypadku nieśmiałego zwierzęcia.\nTaki identyfikator przydaje się nie tylko przy zgubieniu: staje się osobistą stroną pupila — ze zdjęciami ze szczenięctwa, ulubionymi zabawkami i rodzinnymi kadrami.','Jedes Jahr gehen Tausende Katzen und Hunde verloren. Ein normaler Anhänger mit Telefonnummer hilft, doch die Nummer kann sich ändern, und ein Papieranhänger wird nass und verwischt.\nEin QR-Anhänger am Halsband löst das Problem: Wer das Haustier findet, richtet die Handykamera darauf und öffnet sofort eine Seite mit Foto, Namen, Geschichte und einem „Finde mich“-Button. Der Button öffnet Anruf oder Nachricht an den Besitzer — ohne App-Installation und ohne unnötige Daten preiszugeben.\nAuf der Seite können tierärztliche Hinweise, Allergien, Lieblingsfutter stehen und die höfliche Bitte: „Bitte nicht erschrecken, langsam nähern“. Das hilft auch bei scheuen Tieren.\nEin solcher Anhänger nützt nicht nur bei Verlust: Er wird zur persönlichen Haustierseite — mit Welpenfotos, Lieblingsspielzeug und Familienbildern.'],
+a3:['Приглашение на свадьбу или праздник по QR-коду: красиво и удобно','A QR wedding or party invitation: beautiful and convenient','Запрашэнне на вяселле або свята па QR-коду: прыгожа і зручна','Zaproszenie ślubne lub na przyjęcie z kodem QR: pięknie i wygodnie','QR-Hochzeits- oder Feiertagseinladung: schön und praktisch'],
+a3t:['Бумажное приглашение легко потерять, а в мессенджерах оно тонет среди других сообщений. QR-код на открытке решает обе задачи: он открывает красивую страницу праздника в одно касание.\nНа странице — история пары или виновника торжества, фото и видео, точное место с картой и маршрутом, расписание дня, дресс-код, меню и кнопка «Подтвердить участие». Гостям не нужно ничего устанавливать: просто навели камеру.\nДля свадьбы можно добавить мелодию первого танца, капсулу отношений и даже виртуальную книгу пожеланий, куда гости пишут поздравления прямо со своих телефонов.\nТакое приглашение экономит время, красиво смотрится и остаётся на память после праздника.','A paper invitation is easy to lose, and in messengers it drowns among other messages. A QR code on the card solves both: it opens a beautiful event page with one touch.\nOn the page — the story of the couple or the guest of honour, photos and videos, the exact venue with a map and route, the schedule, dress code, menu and a “Confirm attendance” button. Guests do not need to install anything: they just point the camera.\nFor a wedding you can add the first dance melody, a relationship capsule and even a virtual book of wishes where guests write congratulations from their phones.\nSuch an invitation saves time, looks beautiful and stays as a keepsake after the event.','Папяровае запрашэнне лёгка згубіць, а ў месанджарах яно тоне сярод іншых паведамленняў. QR-код на паштоўцы вырашае абедзве задачы: ён адкрывае прыгожую старонку свята ў адзін дотык.\nНа старонцы — гісторыя пары або віноўніка ўрачыстасці, фота і відэа, дакладнае месца з картай і маршрутам, расклад дня, дрэс-код, меню і кнопка «Пацвердзіць удзел». Гасцям не трэба нічога ўсталёўваць: проста навялі камеру.\nДля вяселля можна дадаць мелодыю першага танца, капсулу адносін і нават віртуальную кнігу пажаданняў, куды госці пішуць віншаванні са сваіх тэлефонаў.\nТакое запрашэнне эканоміць час, прыгожа выглядае і застаецца на памяць пасля свята.','Papierowe zaproszenie łatwo zgubić, a w komunikatorach tonie wśród innych wiadomości. Kod QR na kartce rozwiązuje oba problemy: otwiera piękną stronę uroczystości jednym dotknięciem.\nNa stronie — historia pary lub solenizanta, zdjęcia i filmy, dokładne miejsce z mapą i trasą, harmonogram dnia, dress code, menu i przycisk „Potwierdź udział”. Goście nie muszą nic instalować: wystarczy skierować kamerę.\nNa ślub można dodać melodię pierwszego tańca, kapsułę związku, a nawet wirtualną księgę życzeń, w której goście piszą gratulacje ze swoich telefonów.\nTakie zaproszenie oszczędza czas, pięknie wygląda i zostaje na pamiątkę po uroczystości.','Eine Papier-Einladung geht leicht verloren, und in Messengern geht sie zwischen anderen Nachrichten unter. Ein QR-Code auf der Karte löst beides: Er öffnet mit einem Tipp eine schöne Festseite.\nAuf der Seite — die Geschichte des Paares oder des Jubilars, Fotos und Videos, der genaue Ort mit Karte und Route, Tagesablauf, Dresscode, Menü und ein „Teilnahme bestätigen“-Button. Gäste müssen nichts installieren: einfach die Kamera darauf richten.\nFÜr eine Hochzeit lassen sich die Melodie des ersten Tanzes, eine Beziehungskapsel und sogar ein virtuelles Wunschbuch ergänzen, in das Gäste vom Handy aus gratulieren.\nEine solche Einladung spart Zeit, sieht schön aus und bleibt nach dem Fest als Erinnerung.'],
+a4:['Генеалогия и ДНК: как архивный поиск и генетические тесты помогают восстановить историю рода','Genealogy and DNA: restoring a family history and solving puzzles of the past','Генеалогія і ДНК: як архіўны пошук і генетычныя тэсты дапамагаюць аднавіць гісторыю роду','Genealogia i DNA: jak archiwa i testy genetyczne pomagają odtworzyć historię rodu','Genealogie und DNA: wie Archive und Gentests Familiengeschichte und Rätsel der Vergangenheit erschließen'],
+a4t:['Начните дома: со старых писем, подписей на обороте фотографий и рассказов старших. Сегодня изучение истории семьи объединяет два сильных направления: классическую работу в архивах и генетическую генеалогию. ДНК-тесты помогают находить дальних родственников на разных континентах и даже помогают криминалистам раскрывать запутанные дела прошлых десятилетий через ветви семейного древа.\nОднако сам по себе анализ ДНК не называет имён и дат — настоящие доказательства хранятся в документах. Профессиональный архивный поиск позволяет поднять метрические книги XVIII–XX веков и найти места захоронений предков, чтобы добавить на страницу памяти достоверную родословную.','Start at home with old letters, notes on the backs of photos, and stories from elders. Modern family research combines two powerful tools: classic archival work and genetic genealogy. DNA testing connects distant relatives across continents and even helps investigators solve decades-old cold cases by tracing family branches.\nHowever, a DNA test alone does not provide names or dates — real proof lives in historical documents. Through professional archival research, families can uncover 18th–20th century parish registers and forgotten burial sites to include an authentic family tree on their memorial page.','Пачніце дома: са старых лістоў, подпісаў на адвароце фота і расповедаў старэйшых. Сёння вывучэнне гісторыі сям’і аб’ядноўвае класічную працу ў архівах і генетычную генеалогію. ДНК-тэсты дапамагаюць знаходзіць далёкіх сваякоў на розных кантынентах і нават дапамагаюць крыміналістам раскрываць заблытаныя справы мінулых дзесяцігоддзяў.\nАднак сам па сабе аналіз ДНК не называе імёнаў і дат — доказы захоўваюцца ў дакументах. Прафесійны архіўны пошук дазваляе падняць метрычныя кнігі XVIII–XX стагоддзяў і дадаць на старонку памяці дакладны радавод.','Zacznij w domu od starych listów, podpisów na odwrocie zdjęć i opowieści starszych. Dzisiejsze badania łączą klasyczną pracę w archiwach oraz genealogię genetyczną. Testy DNA pomagają odnajdywać dalekich krewnych i wspierają śledczych w rozwiązywaniu dawnych zagadek kryminalnych.\nSam test DNA nie poda jednak imion ani dat — prawdziwe dowody kryją się w dokumentach. Profesjonalne badania archiwalne pozwalają odnaleźć księgi metrykalne z XVIII–XX wieku oraz miejsca pochówku przodków.','Beginnen Sie zu Hause mit alten Briefen, Notizen auf Fotos und Erzählungen der Älteren. Moderne Familienforschung verbindet klassische Archivarbeit und genetische Genealogie. DNA-Tests führen entfernte Verwandte über Kontinente hinweg zusammen und helfen Ermittlern, alte Rätsel über Stammbaumzweige zu lösen.\nEin Gentest allein nennt jedoch keine Namen oder Daten – echte Beweise liegen in historischen Akten. Professionelle Archivforschung erschließt Kirchenbücher des 18.–20. Jahrhunderts und Grabstätten.'],
+link:['Генеалогия и архивные исследования','Genealogy and archive research','Генеалогія і архіўныя даследаванні','Genealogia i badania archiwalne','Genealogie und Archivforschung'],
+a5:['Какой носитель выбрать для QR-кода: гравировка на граните, металлокерамика или металл','Which carrier for a QR code: granite engraving, ceramic or metal','Які носьбіт выбраць для QR-кода: гравіроўка на граніце, металакераміка ці метал','Jaki nośnik kodu QR: grawer w granicie, ceramika czy metal','Welcher Träger für den QR-Code: Granitgravur, Keramik oder Metall'],
+a5t:['Чтобы QR-код легко считывался камерой смартфона в яркое солнце, дождь или мороз спустя десятилетия, важны высокий контраст и стойкость материала.\nЛазерная гравировка на чёрном граните долговечна, но надёжно работает только на тёмном полированном камне — на сером или пёстром граните камера может не распознать код.\nМеталлокерамика гармонично сочетается с классическими портретами и не выгорает на солнце, но может сколоться от сильного удара. Таблички из нержавеющей стали или анодированного алюминия дают максимальный контраст при любом освещении. При любом выборе проверьте код несколькими телефонами до и после установки.','For a QR code to scan effortlessly in sun, rain or frost for decades, high contrast and durability are essential.\nLaser engraving on black granite lasts for generations, but scans reliably only on dark polished stone — on gray or speckled granite, cameras often struggle to read the code.\nFired ceramic (photoceramics) blends seamlessly with traditional portraits and resists UV fading, though it can chip on heavy impact. Stainless steel or anodised aluminium plaques offer the sharpest contrast in any weather and easily attach to any monument. Whichever you choose, test the code with several phones before and after installation.','Каб QR-код лёгка счытваўся камерай смартфона ў яркае сонца, дождж ці мароз праз дзесяцігоддзі, важныя высокі кантраст і ўстойлівасць матэрыялу.\nЛазерная гравіроўка на чорным граніце даўгавечная, але надзейна працуе толькі на цёмным паліраваным камені — на шэрым або стракатым граніце камера можа не распазнаць код.\nМеталакераміка гарманічна спалучаецца з партрэтамі і не выгарае на сонцы, але можа адкалоцца ад удару. Пласціны з нержавеючай сталі ці анадаванага алюмінію даюць максімальны кантраст. Праверце код некалькімі тэлефонамі да і пасля ўстаноўкі.','Aby kod QR był bez trudu odczytywany przez smartfony w słońcu, deszczu czy mrozie przez dziesięciolecia, kluczowe są wysoki kontrast i trwałość.\nGrawerowanie laserowe na czarnym granicie jest niezwykle trwałe, ale działa niezawodnie tylko na ciemnym, polerowanym kamieniu — na szarym granicie aparat może mieć problem z odczytem.\nFotoceramika harmonijnie komponuje się z portretami i nie blaknie, choć może się wyszczerbić. Płytki ze stali nierdzewnej lub aluminium zapewniają najwyższy kontrast. Sprawdź kod kilkoma telefonami przed i po montażu.','Damit ein QR-Code auch nach Jahrzehnten bei Sonne, Regen oder Frost mühelos gescannt werden kann, sind hoher Kontrast und Wetterfestigkeit entscheidend.\nLasergravur auf schwarzem Granit hält über Generationen, funktioniert aber nur auf dunklem, poliertem Stein zuverlässig – auf grauem Granit erkennt die Kamera die Punkte oft schlecht.\nFotokeramik fügt sich harmonisch in Grabporträts ein und ist lichtecht, kann aber bei Stößen abplatzen. Platten aus Edelstahl oder Aluminium bieten höchsten Kontrast. Testen Sie den Code vor und nach der Montage mit mehreren Handys.'],
+a6:['Капсула времени: письмо в будущее для близких и для себя','Time capsule: a letter to the future for loved ones and for yourself','Капсула часу: ліст у будучыню для блізкіх і для сябе','Kapsuła czasu: list w przyszłość dla bliskich i dla siebie','Zeitkapsel: ein Brief in die Zukunft für Liebe und für sich selbst'],
+a6t:['Капсула времени — это способ сказать то, что трудно выразить словами сегодня. Родители записывают малышу письмо к его 18-летию, пара — в день свадьбы, друзья — к будущей встрече через двадцать лет.\nРаньше капсулы закапывали в землю или прятали в банке в шкафу — и часто теряли. С QR-кодом капсула становится цифровой: фотографии, голосовые послания, видео и текст бережно хранятся на надёжном хостинге и открываются в одно касание в нужный день.\nQR можно наклеить на коробку с первым локоном, на детскую книжку, на открытку ко дню рождения или на свадебный альбом. Получатель наводит камеру — и слышит голос, видит фотографии, читает пожелания.\nТак память о моменте остаётся не только в сердце, но и в осязаемой форме — и её можно передать дальше.','A time capsule is a way to say what is hard to express in words today. Parents record a letter to their baby for their 18th birthday, a couple — on their wedding day, friends — for a meeting twenty years later.\nOnce capsules were buried in the ground or hidden in a jar in a cupboard — and often lost. With a QR code the capsule becomes digital: photos, voice messages, videos and text are carefully stored on reliable hosting and open with one touch on the right day.\nThe QR can be stuck on a box with the first lock of hair, on a children’s book, on a birthday card or a wedding album. The recipient points the camera — and hears a voice, sees photos, reads wishes.\nSo the memory of a moment stays not only in the heart but also in a tangible form — and can be passed on.','Капсула часу — гэта спосаб сказаць тое, што цяжка выказаць словамі сёння. Бацькі запісваюць малому ліст да яго 18-годдзя, пара — у дзень вяселля, сябры — да будучай сустрэчы праз дваццаць гадоў.\nРаней капсулы закопвалі ў зямлю або хавалі ў банцы ў шафе — і часта гублялі. З QR-кодам капсула становіцца лічбавай: фотаздымкі, галасавыя пасланні, відэа і тэкст беражліва захоўваюцца на надзейным хосцінгу і адкрываюцца ў адзін дотык у патрэбны дзень.\nQR можна наклеіць на скрынку з першым пасмам валасоў, на дзіцячую кніжку, на паштоўку да дня нараджэння або на вясельны альбом. Атрымальнік наводзіць камеру — і чуе голас, бачыць фотаздымкі, чытае пажаданні.\nТак памяць пра момант застаецца не толькі ў сэрцы, але і ў адчувальнай форме — і яе можна перадаць далей.','Kapsuła czasu to sposób, by powiedzieć to, co dziś trudno wyrazić słowami. Rodzice nagrywają list do dziecka na jego 18. urodziny, para — w dniu ślubu, przyjaciele — na spotkanie za dwadzieścia lat.\nKiedyś kapsuły zakopywano w ziemi lub chowano w słoiku w szafie — i często ginęły. Z kodem QR kapsuła staje się cyfrowa: zdjęcia, wiadomości głosowe, filmy i tekst są starannie przechowywane na niezawodnym hostingu i otwierają się jednym dotknięciem w odpowiednim dniu.\nKod QR można nakleić na pudełko z pierwszym loczkiem, na dziecięcą książkę, na kartkę urodzinową lub na album ślubny. Odbiorca kieruje kamerę — i słyszy głos, widzi zdjęcia, czyta życzenia.\nTak pamięć o chwili zostaje nie tylko w sercu, ale i w namacalnej formie — i można ją przekazać dalej.','Eine Zeitkapsel ist eine Möglichkeit, das zu sagen, was heute schwer in Worte zu fassen ist. Eltern nehmen einen Brief an ihr Baby zum 18. Geburtstag auf, ein Paar — am Hochzeitstag, Freunde — für ein Treffen zwanzig Jahre später.\nFrüher wurden Kapseln in der Erde vergraben oder in einem Glas im Schrank versteckt — und gingen oft verloren. Mit einem QR-Code wird die Kapsel digital: Fotos, Sprachnachrichten, Videos und Text werden sorgfältig auf zuverlässigem Hosting aufbewahrt und öffnen sich mit einem Tipp am richtigen Tag.\nDer QR-Code lässt sich auf eine Schachtel mit der ersten Haarsträhne kleben, auf ein Kinderbuch, auf eine Geburtstagskarte oder ein Hochzeitsalbum. Der Empfänger richtet die Kamera darauf — und hört eine Stimme, sieht Fotos, liest Wünsche.\nSo bleibt die Erinnerung an einen Moment nicht nur im Herzen, sondern auch in greifbarer Form — und lässt sich weitergeben.'],
+hGuide:['Как открыть страницу','How to open a page','Як адкрыць старонку','Jak otworzyć stronę','So öffnen Sie die Seite'],
+g1:['1. Откройте камеру на смартфоне','1. Open the camera on your smartphone','1. Адкрыйце камеру на смартфоне','1. Otwórz aparat w smartfonie','1. Öffnen Sie die Kamera am Smartphone'],
+g2:['2. Наведите на QR-код','2. Point it at the QR code','2. Навядзіце на QR-код','2. Skieruj na kod QR','2. Auf den QR-Code richten'],
+g3:['3. Нажмите на всплывающую ссылку','3. Tap the link that appears','3. Націсніце на спасылку, што з’явілася','3. Dotknij wyświetlonego linku','3. Auf den angezeigten Link tippen'],
+hCont:['Свяжитесь с нами','Contact us','Звяжыцеся з намі','Skontaktuj się z nami','Kontaktieren Sie uns'],
+cont:['Работаем онлайн по всему миру (RU, EN, BY, PL, DE). Напишите на почту или заполните форму — ответим в течение дня. Telegram: @MemoryQRbot','We work online worldwide (RU, EN, BY, PL, DE). Email us or fill in the form — reply within a day. Telegram: @MemoryQRbot','Працуем анлайн па ўсім свеце (RU, EN, BY, PL, DE). Напішыце на пошту або запоўніце форму — адказ на працягу дня. Telegram: @MemoryQRbot','Działamy online na całym świecie (RU, EN, BY, PL, DE). Napisz e-mail lub wypełnij formularz — odpowiemy w ciągu dnia. Telegram: @MemoryQRbot','Wir arbeiten weltweit online (RU, EN, BY, PL, DE). Schreiben Sie uns oder nutzen Sie das Formular — Antwort innerhalb eines Tages. Telegram: @MemoryQRbot'],
+copy:['Скопировать Email','Copy email','Скапіяваць Email','Kopiuj e-mail','E-Mail kopieren'],
+mailBtn:['Написать письмо','Write an email','Напісаць ліст','Napisz e-mail','E-Mail schreiben'],
+qrTitle:['Наведите камеру','Point the camera','Навядзіце камеру','Skieruj kamerę','Kamera richten'],
+qrHint:['чтобы оживить историю','to bring the story to life','каб ажывіць гісторыю','aby ożywić historię','um die Geschichte lebendig zu machen'],
+copied:['Скопировано!','Copied!','Скапіявана!','Skopiowano!','Kopiert!'],
+fName:['Ваше имя','Your name','Ваша імя','Imię','Ihr Name'],
+fLang:['Предпочитаемый язык общения','Preferred language','Пажаданая мова зносін','Preferowany język','Bevorzugte Sprache'],
+fContact:['Ваш контакт для ответа (Email, Telegram или WhatsApp)','Contact for reply (Email, Telegram or WhatsApp)','Ваш кантакт для адказу (Email, Telegram або WhatsApp)','Kontakt do odpowiedzi (e-mail, Telegram lub WhatsApp)','Kontakt für die Antwort (E-Mail, Telegram oder WhatsApp)'],
+fMsg:['Опишите ваши пожелания (фото, видео, AI-оживление, история и т.д.)','Describe your wishes (photos, video, AI animation, story, etc.)','Апішыце пажаданні (фота, відэа, AI-ажыўленне, гісторыя і г.д.)','Opisz życzenia (zdjęcia, film, animacja AI, historia itp.)','Ihre Wünsche (Fotos, Video, KI-Animation, Geschichte usw.)'],
+agree:['Я согласен(на) на обработку персональных данных и связь в текстовом формате','I agree to the processing of my personal data and to contact in writing','Я згодны(на) на апрацоўку персанальных даных і сувязь у тэкставым фармаце','Zgadzam się na przetwarzanie danych osobowych i kontakt pisemny','Ich stimme der Datenverarbeitung und dem schriftlichen Kontakt zu'],
+send:['Отправить заявку','Send request','Адправіць заяўку','Wyślij','Anfrage senden'],
+ok:['Спасибо! Ваша заявка отправлена.','Thank you! Your request has been sent.','Дзякуй! Ваша заяўка адпраўлена.','Dziękujemy! Zapytanie wysłane.','Danke! Ihre Anfrage wurde gesendet.'],
+mailto:['Откроется почтовая программа. Нажмите в ней «Отправить».','Your email app will open. Press “Send” there to finish.','Адкрыецца паштовая праграма. Націсніце ў ёй «Адправіць».','Otworzy się program pocztowy. Naciśnij w nim „Wyślij”.','Ihr E-Mail-Programm öffnet sich. Tippen Sie dort auf „Senden“.'],
+err:['Не отправлено. Напишите нам на почту.','Not sent. Please email us directly.','Не адпраўлена. Напішыце нам на пошту.','Nie wysłano. Napisz do nas e-mail.','Nicht gesendet. Bitte schreiben Sie uns eine E-Mail.'],
+by:['Сайт сделан:','Website by:','Сайт зроблены:','Strona wykonana przez:','Website erstellt von:'],
+
+/* --- FAQ --- */
+hFaq:['Частые вопросы','Frequently asked questions','Частыя пытанні','Najczęstsze pytania','Häufige Fragen'],
+fq1:['Как долго хранится страница?','How long does the page stay online?','Як доўга захоўваецца старонка?','Jak długo strona jest dostępna?','Wie lange bleibt die Seite online?'],
+fa1:['Страница на GitHub Pages (бесплатный хостинг). Вечное хранение не гарантируется; при необходимости перенесём. Все данные с резервными копиями.','The page is on GitHub Pages (free hosting). Eternal storage is not guaranteed; if needed we will move it. All data is backed up.','Старонка на GitHub Pages (бясплатны хосцінг). Вечнае захаванне не гарантуецца; пры неабходнасці перанясём. Усе даныя з рэзервовымі копіямі.','Strona na GitHub Pages (darmowy hosting). Wieczne przechowywanie nie jest gwarantowane; w razie potrzeby przeniesiemy. Dane z kopiami zapasowymi.','Die Seite liegt auf GitHub Pages (kostenloses Hosting). Ewige Speicherung ist nicht garantiert; bei Bedarf ziehen wir um. Alle Daten mit Backups.'],
+fq2:['На что можно нанести QR-код?','Where can the QR code be placed?','На што можна нанесці QR-код?','Na co można nanieść kod QR?','Worauf kann der QR-Code aufgebracht werden?'],
+fa2:['Куда угодно: табличка, альбом, жетон, открытка, кулон. Мы делаем только QR-страницу и передаём код SVG/PDF — таблички и жетоны изготавливают мастерские или вы сами.','Anywhere: plaque, album, pet tag, card, pendant. We only make the QR page and supply the code as SVG/PDF — plaques and tags are made by workshops or you.','Куды заўгодна: таблічка, альбом, жэтон, паштоўка, кулон. Мы робім толькі QR-старонку і перадаём код SVG/PDF — таблічкі і жэтоны вырабляюць майстэрні або вы самі.','Wszędzie: tablica, album, identyfikator, kartka, wisiorek. Tworzymy tylko stronę QR i przekazujemy kod SVG/PDF — tablice i identyfikatory wykonują pracownie lub Ty sam.','Überall: Tafel, Album, Anhänger, Karte, Anhänger. Wir erstellen nur die QR-Seite und liefern den Code als SVG/PDF — Tafeln und Anhänger fertigen Werkstätten oder Sie selbst.'],
+fq3:['Можно ли внести правки?','Can I make changes?','Ці можна ўнесці правак?','Czy można wprowadzić poprawki?','Kann ich Änderungen vornehmen?'],
+fa3:['До утверждения финальной версии — исправления по вашим замечаниям. После сдачи дальнейшие изменения — платная услуга.','Before the final version is approved — corrections per your comments. After delivery, further changes are a paid service.','Да зацвярджэння фінальнай версіі — выпраўленні па вашых заўвагах. Пасля здачы далейшыя змены — платная паслуга.','Przed zatwierdzeniem finalnej wersji — poprawki według uwag. Po przekazaniu dalsze zmiany są usługą płatną.','Vor Freigabe der endgültigen Version — Korrekturen nach Ihren Anmerkungen. Nach Übergabe sind weitere Änderungen kostenpflichtig.'],
+fq4:['Как заказать страницу?','How do I order a page?','Як замовіць старонку?','Jak zamówić stronę?','Wie bestelle ich eine Seite?'],
+fa4:['Напишите на me.memoryqr@gmail.com или заполните форму. Ответим в течение дня и назовём точную стоимость.','Email me.memoryqr@gmail.com or fill in the form. We reply within a day and give an exact price.','Напішыце на me.memoryqr@gmail.com або запоўніце форму. Адказ на працягу дня і дакладны кошт.','Napisz na me.memoryqr@gmail.com lub wypełnij formularz. Odpowiemy w ciągu dnia i podamy cenę.','Schreiben Sie an me.memoryqr@gmail.com oder füllen Sie das Formular aus. Antwort innerhalb eines Tages, genauer Preis.'],
+tgBtn:['Написать в Telegram-бот','Message on Telegram Bot','Напісаць у Telegram-бот','Napisz na bocie Telegram','Im Telegram-Bot schreiben'],
+tgAria:['Написать в Telegram-бот @MemoryQRbot, откроется в новой вкладке','Message the Telegram bot @MemoryQRbot, opens in a new tab','Напісаць у Telegram-бот @MemoryQRbot, адкрыецца ў новай укладцы','Napisz do bota Telegram @MemoryQRbot, otworzy się w nowej karcie','Im Telegram-Bot @MemoryQRbot schreiben, öffnet sich in einem neuen Tab'],
+copyAria:['Скопировать адрес электронной почты me.memoryqr@gmail.com','Copy the email address me.memoryqr@gmail.com','Скапіяваць адрас электроннай пошты me.memoryqr@gmail.com','Skopiuj adres e-mail me.memoryqr@gmail.com','E-Mail-Adresse me.memoryqr@gmail.com kopieren'],
+aLangGrp:['Выбор языка сайта','Choose site language','Выбар мовы сайта','Wybór języka strony','Sprache der Website wählen'],
+newTab:['откроется в новой вкладке','opens in a new tab','адкрыецца ў новай укладцы','otworzy się w nowej karcie','öffnet sich in einem neuen Tab'],
+qrAlt:['QR-код MemoryQR: наведите камеру телефона','MemoryQR QR code: point your phone camera at it','QR-код MemoryQR: навядзіце камеру тэлефона','Kod QR MemoryQR: skieruj aparat telefonu','MemoryQR-QR-Code: Handykamera darauf richten'],
+aSkip:['Перейти к содержимому','Skip to content','Перайсці да зместу','Przejdź do treści','Zum Inhalt springen'],
+aBtn:['Доступность','Accessibility','Даступнасць','Dostępność','Barrierefreiheit'],
+aTitle:['Меню доступности','Accessibility menu','Меню даступнасці','Menu dostępności','Barrierefreiheit-Menü'],
+aClose:['Закрыть меню доступности','Close the accessibility menu','Закрыць меню даступнасці','Zamknij menu dostępności','Barrierefreiheit-Menü schließen'],
+aFs:['Размер текста','Text size','Памер тэксту','Rozmiar tekstu','Textgröße'],
+aF1:['100% обычный','100% normal','100% звычайны','100% zwykły','100% normal'],
+aF2:['130% крупный','130% large','130% буйны','130% duży','130% groß'],
+aF3:['160% очень крупный','160% extra large','160% вельмі буйны','160% bardzo duży','160% sehr groß'],
+aCon:['Контраст и цвет','Contrast and colour','Кантраст і колер','Kontrast i kolor','Kontrast und Farbe'],
+aC0:['Стандартная схема','Standard scheme','Стандартная схема','Schemat standardowy','Standardschema'],
+aC1:['Черным по белому','Black on white','Чорным па белым','Czarny na białym','Schwarz auf Weiß'],
+aC2:['Белым по черному','White on black','Белым па чорным','Biały na czarnym','Weiß auf Schwarz'],
+aC3:['Желтым по темно-синему','Yellow on dark blue','Жоўтым па цёмна-сінім','Żółty na granatowym','Gelb auf Dunkelblau'],
+aDys:['Режим для дислексии','Dyslexia mode','Рэжым для дыслексіі','Tryb dla dysleksji','Legasthenie-Modus'],
+aNo:['Отключить картинки и анимацию','Turn off images and animation','Адключыць карцінкі і анімацыю','Wyłącz obrazy i animacje','Bilder und Animationen ausschalten'],
+aVoice:['Голосовая озвучка','Read aloud','Галасавая азвучка','Czytanie na głos','Vorlesen'],
+aRead:['Озвучить страницу','Read the page aloud','Азвучыць старонку','Przeczytaj stronę','Seite vorlesen'],
+aStop:['Стоп','Stop','Стоп','Stop','Stopp'],
+aRul:['Линейка чтения','Reading ruler','Лінейка чытання','Linijka do czytania','Leselineal'],
+aReset:['Сбросить настройки','Reset settings','Скінуць налады','Zresetuj ustawienia','Einstellungen zurücksetzen'],
+aNoSpeech:['Озвучка не поддерживается этим браузером.','Read-aloud is not supported by this browser.','Азвучка не падтрымліваецца гэтым браўзерам.','Ta przeglądarka nie obsługuje czytania na głos.','Dieser Browser unterstützt das Vorlesen nicht.'],
+aBadge:['Доступно для людей с инвалидностью (WCAG 2.1 AA)','Accessible for people with disabilities (WCAG 2.1 AA)','Даступна для людзей з інваліднасцю (WCAG 2.1 AA)','Dostępne dla osób z niepełnosprawnościami (WCAG 2.1 AA)','Barrierefrei für Menschen mit Behinderungen (WCAG 2.1 AA)'],
+hugAlt:['Иллюстрация: человек обнимает QR-код MemoryQR. Наведите камеру телефона','Illustration: a person hugging the MemoryQR code. Point your phone camera at it','Ілюстрацыя: чалавек абдымае QR-код MemoryQR. Навядзіце камеру тэлефона','Ilustracja: osoba przytula kod QR MemoryQR. Skieruj aparat telefonu','Illustration: eine Person umarmt den MemoryQR-Code. Handykamera darauf richten'],
+};
+const $=s=>document.querySelector(s);
+let i=0,art=0,state='';
+const t=k=>D[k][i];
+const icon=p=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>`;
+const S=['M3 5h18v14H3zM3 16l5-5 5 5 3-3 5 5','M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zv14','M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z','M3 6h12v12H3zM15 10l6-4v12l-6-4','M4 20l11-11M14 4l1 3 3 1-3 1-1 3-1-3-3-1 3-1z','M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6'];
+const G=['M3 8h4l2-3h6l2 3h4v11H3zM12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z','M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5M7 7h4v4H7zM13 13h4v4h-4z','M9 12V5a2 2 0 0 1 4 0v6l5 1v5l-2 5h-7l-5-7 2-2z'];
+function fill(){
+const a=$('#modal');
+a.querySelector('h3').textContent=t('a'+art);
+const box=a.querySelector('div');
+box.innerHTML=t('a'+art+'t').split('\n').map(p=>`<p>${p}</p>`).join('');
+if(art==4)box.innerHTML+=`<p><a href="https://genealogy-belarus.github.io/index.html" target="_blank" rel="noopener" style="color:#8C7A5B;text-decoration:underline">${t('link')}</a></p>`;
+}
+function updateDemoLinks(){
+  document.querySelectorAll('#demos a[href^="demo"]').forEach(a=>{
+    const base=a.getAttribute('href').split('?')[0];
+    a.setAttribute('href', base+'?lang='+L[i]);
+  });
+}
+function render(){
+document.documentElement.lang=i==2?'be':L[i];
+$('#sGrid').innerHTML=S.map((p,n)=>`<article class="card"><div>${icon(p)}<h3>${t('s'+(n+1))}</h3><p>${t('s'+(n+1)+'t')}</p></div></article>`).join('');
+$('#aGrid').innerHTML=[1,2,3,4,5,6].map(n=>`<article class="card"><h3>${t('a'+n)}</h3><button class="btn ghost" data-a="${n}">${t('read')}</button></article>`).join('');
+$('#gGrid').innerHTML=G.map((p,n)=>`<div class="card">${icon(p)}<p>${t('g'+(n+1))}</p></div>`).join('');
+$('#faqList').innerHTML=[1,2,3,4].map(n=>`<details><summary>${t('fq'+n)}</summary><p>${t('fa'+n)}</p></details>`).join('');
+document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+$('#status').textContent=state?t(state):'';
+document.querySelectorAll('.lang button').forEach((b,n)=>b.setAttribute('aria-pressed',n==i));
+updateDemoLinks();
+document.querySelectorAll('[data-aria]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.aria)));
+document.querySelectorAll('[data-alt]').forEach(e=>e.alt=t(e.dataset.alt));
+document.querySelectorAll('#demos article').forEach((a,n)=>{const l=a.querySelector('a');if(l)l.setAttribute('aria-label',t('open')+': '+t('d'+(n+1))+' — '+t('newTab'))});
+$('#aMsg').textContent='';
+measure();
+if(art)fill();
+}
+L.forEach((l,n)=>{const b=document.createElement('button');b.textContent=l.toUpperCase();b.lang=l=='by'?'be':l;b.setAttribute('aria-label',['Русский','English','Беларуская','Polski','Deutsch'][n]);b.type='button';b.onclick=()=>{
+  i=n;stopSpeech();render();
+  try{localStorage.setItem('memoryqr_lang',L[i])}catch(e){}
+};$('.lang').append(b)});
+$('#aGrid').onclick=e=>{const n=e.target.dataset.a;if(n){art=+n;fill();$('#modal').showModal()}};
+$('#modal button').onclick=()=>$('#modal').close();
+$('#modal').onclick=e=>{if(e.target===e.currentTarget)e.target.close()};
+$('#copy').onclick=async e=>{const b=e.target,m='me.memoryqr@gmail.com';
+try{await navigator.clipboard.writeText(m);b.textContent=t('copied');setTimeout(()=>b.textContent=t('copy'),2000)}catch{prompt('Email',m)}};
+$('#form').onsubmit=async e=>{e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f));
+const say=k=>{state=k;$('#status').textContent=t(k)};
+if(!'1ed45d46-a6bc-4d52-9a87-a00982a74d2c'){say('mailto');location.href='mailto:me.memoryqr@gmail.com?subject=MemoryQR&body='+encodeURIComponent(`${d.name}\n${d.language}\n${d.contact}\n\n${d.message}`);return}
+const btn=f.querySelector('button');btn.disabled=true;
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'1ed45d46-a6bc-4d52-9a87-a00982a74d2c',subject:'MemoryQR request',...d})});
+if(!(await r.json()).success)throw 0;f.reset();say('ok')}catch{say('err')}
+btn.disabled=false};
+
+
+/* ===== Меню доступности ===== */
+const A={fs:100,c:'',dys:0,no:0,rul:0};
+try{Object.assign(A,JSON.parse(localStorage.getItem('memoryqr_a11y')||'{}'))}catch(e){}
+const H=document.documentElement,P=$('#a11yPanel');
+function measure(){requestAnimationFrame(()=>{H.style.setProperty('--aph',(!P.hidden&&innerWidth>=768)?P.offsetHeight+'px':'0px')})}
+function applyA(){
+H.classList.remove('fs130','fs160','c-bw','c-wb','c-yb');
+if(A.fs==130||A.fs==160)H.classList.add('fs'+A.fs);
+if(A.c)H.classList.add(A.c);
+H.classList.toggle('dys',!!A.dys);H.classList.toggle('noimg',!!A.no);
+$('#ruler').hidden=!A.rul;
+document.querySelectorAll('[data-fs]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.fs===+A.fs));
+document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===A.c));
+$('#aDys').setAttribute('aria-pressed',!!A.dys);$('#aNo').setAttribute('aria-pressed',!!A.no);$('#aRul').setAttribute('aria-pressed',!!A.rul);
+try{localStorage.setItem('memoryqr_a11y',JSON.stringify(A))}catch(e){}
+measure();
+}
+function openP(){P.hidden=false;H.classList.add('ap-open');document.querySelectorAll('[data-open-a11y]').forEach(b=>b.setAttribute('aria-expanded','true'));measure();$('#a11yClose').focus()}
+function closeP(){P.hidden=true;H.classList.remove('ap-open');H.style.setProperty('--aph','0px');document.querySelectorAll('[data-open-a11y]').forEach(b=>b.setAttribute('aria-expanded','false'));const o=[...document.querySelectorAll('[data-open-a11y]')].find(b=>b.offsetParent);if(o)o.focus()}
+document.querySelectorAll('[data-open-a11y]').forEach(b=>b.onclick=()=>P.hidden?openP():closeP());
+$('#a11yClose').onclick=closeP;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!P.hidden)closeP()});
+addEventListener('resize',measure);
+document.querySelectorAll('[data-fs]').forEach(b=>b.onclick=()=>{A.fs=+b.dataset.fs;applyA()});
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{A.c=b.dataset.c;applyA()});
+$('#aDys').onclick=()=>{A.dys=A.dys?0:1;applyA()};
+$('#aNo').onclick=()=>{A.no=A.no?0:1;applyA()};
+$('#aRul').onclick=()=>{A.rul=A.rul?0:1;$('#ruler').style.top=(innerHeight/2-28)+'px';applyA()};
+$('#aReset').onclick=()=>{Object.assign(A,{fs:100,c:'',dys:0,no:0,rul:0});stopSpeech();applyA()};
+const ry=y=>{if(A.rul)$('#ruler').style.top=Math.max(0,y-28)+'px'};
+addEventListener('mousemove',e=>ry(e.clientY),{passive:true});
+['touchstart','touchmove'].forEach(ev=>addEventListener(ev,e=>{if(e.touches[0])ry(e.touches[0].clientY)},{passive:true}));
+/* Озвучка (Web Speech API) */
+function stopSpeech(){try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}}
+function readPage(){
+if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined'){$('#aMsg').textContent=t('aNoSpeech');return}
+$('#aMsg').textContent='';stopSpeech();
+const txt=(document.querySelector('main').innerText+' . '+document.querySelector('footer').innerText).replace(/\s+/g,' ');
+const parts=txt.match(/[^.!?…]+[.!?…]*/g)||[txt],chunks=[];let cur='';
+parts.forEach(p=>{if((cur+p).length>200&&cur){chunks.push(cur);cur=''}cur+=p});if(cur)chunks.push(cur);
+const voices=speechSynthesis.getVoices();let lang=['ru-RU','en-US','be-BY','pl-PL','de-DE'][i];
+if(i==2&&!voices.some(v=>v.lang.toLowerCase().startsWith('be')))lang='ru-RU';
+const lc=lang.toLowerCase(),v=voices.find(v=>v.lang.replace('_','-').toLowerCase()===lc)||voices.find(v=>v.lang.toLowerCase().startsWith(lc.slice(0,2)));
+chunks.forEach(c=>{const u=new SpeechSynthesisUtterance(c);u.lang=lang;if(v)u.voice=v;speechSynthesis.speak(u)});
+}
+$('#aRead').onclick=readPage;$('#aStop').onclick=stopSpeech;
+addEventListener('pagehide',stopSpeech);
+applyA();
+
+/* Восстановление выбранного языка при загрузке (по localStorage) */
+try{
+  const saved=localStorage.getItem('memoryqr_lang');
+  const idx=L.indexOf(saved);
+  if(idx>=0) i=idx;
+}catch(e){}
+
+render();
+</script>
+</body>
+</html>
